@@ -45,15 +45,27 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  const smoother = ScrollSmoother.create({
-    wrapper: "#smooth-wrapper",
-    content: "#smooth-content",
-    smooth: 2,
-    smoothTouch: false,
-    normalizeScroll: true,
-    ignoreMobileResize: true,
-    effects: true,
-    preventDefault: true,
+  let smoother = null;
+  const smootherMm = gsap.matchMedia();
+
+  smootherMm.add("(min-width: 1200px)", () => {
+    smoother = ScrollSmoother.create({
+      wrapper: "#smooth-wrapper",
+      content: "#smooth-content",
+      smooth: 2,
+      smoothTouch: false,
+      normalizeScroll: true,
+      ignoreMobileResize: true,
+      effects: true,
+      preventDefault: true,
+    });
+
+    return () => {
+      if (smoother) {
+        smoother.kill();
+        smoother = null;
+      }
+    };
   });
 
   // --- FIXED SOCIAL LINKS BACKGROUND COLOR ADAPTATION ---
@@ -194,44 +206,131 @@ gsap.utils.toArray(".clusterBurrowing").forEach((container) => {
   const innerElement = container.querySelector(".paralax_eff");
 
   if (innerElement) {
-    // Set initial position
-    gsap.set(innerElement, { yPercent: -50 });
+    const isNewsHeading = !!container.closest(".news_section");
 
-    // Create animation for THIS specific container
-    gsap.to(innerElement, {
-      yPercent: 50, // Reduced from 100 for a smoother feel across multiple sections
-      ease: "none",
-      scrollTrigger: {
-        trigger: container,
-        start: "top bottom", // Starts when container enters bottom of screen
-        end: "bottom top",   // Ends when container leaves top of screen
-        scrub: true
-      }
-    });
+    if (isNewsHeading) {
+      const newsParallaxMm = gsap.matchMedia();
+      newsParallaxMm.add("(min-width: 768px)", () => {
+        gsap.set(innerElement, { yPercent: -50 });
+        const tween = gsap.to(innerElement, {
+          yPercent: 50,
+          ease: "none",
+          scrollTrigger: {
+            trigger: container,
+            start: "top bottom",
+            end: "bottom top",
+            scrub: true
+          }
+        });
+        return () => {
+          tween.kill();
+          gsap.set(innerElement, { clearProps: "yPercent,transform" });
+        };
+      });
+    } else {
+      gsap.set(innerElement, { yPercent: -50 });
+
+      gsap.to(innerElement, {
+        yPercent: 50,
+        ease: "none",
+        scrollTrigger: {
+          trigger: container,
+          start: "top bottom",
+          end: "bottom top",
+          scrub: true
+        }
+      });
+    }
   }
 });
-
-  /* ðŸ”¹ Horizontal Scroll for Services */
+  /* 🔹 Horizontal Scroll for Services (Desktop) & Swiper Slider (<= 991px) */
   const servicesWrapper = document.querySelector(".services_wrapper");
+  const servicesCon = document.querySelector(".services_con");
   const servicesRow = document.querySelector(".services_scroll_row");
 
-  if (servicesWrapper && servicesRow) {
-    function getScrollAmount() {
-      let wrapperWidth = servicesRow.scrollWidth;
-      return -(wrapperWidth - window.innerWidth);
-    }
-    
-    gsap.to(servicesRow, {
-      x: getScrollAmount,
-      ease: "none",
-      scrollTrigger: {
-        trigger: servicesWrapper,
-        start: "top top",
-        pin: true,
-        scrub: 1,
-        end: () => `+=${servicesRow.scrollWidth - window.innerWidth}`,
-        invalidateOnRefresh: true
+  if (servicesWrapper && servicesCon && servicesRow) {
+    const servicesMm = gsap.matchMedia();
+
+    servicesMm.add("(min-width: 992px)", () => {
+      function getScrollAmount() {
+        let wrapperWidth = servicesRow.scrollWidth;
+        return -(wrapperWidth - window.innerWidth);
       }
+
+      const tween = gsap.to(servicesRow, {
+        x: getScrollAmount,
+        ease: "none",
+        scrollTrigger: {
+          trigger: servicesWrapper,
+          start: "top top",
+          pin: true,
+          scrub: 1,
+          end: () => `+=${servicesRow.scrollWidth - window.innerWidth}`,
+          invalidateOnRefresh: true
+        }
+      });
+
+      return () => {
+        tween.kill();
+        gsap.set(servicesRow, { clearProps: "x,transform" });
+      };
+    });
+
+    servicesMm.add("(max-width: 991px)", () => {
+      let servicesSwiper = null;
+      const slides = Array.from(servicesRow.children);
+
+      servicesCon.classList.add("swiper");
+      servicesRow.classList.add("swiper-wrapper");
+      servicesRow.classList.remove("row", "w-100");
+      slides.forEach((slide) => {
+        slide.classList.add("swiper-slide");
+      });
+
+      const prevBtn = servicesWrapper.querySelector(".services_swiper_prev");
+      const nextBtn = servicesWrapper.querySelector(".services_swiper_next");
+
+      if (typeof Swiper !== "undefined") {
+        servicesSwiper = new Swiper(servicesCon, {
+          slidesPerView: 1.1,
+          spaceBetween: 16,
+          grabCursor: true,
+          navigation: {
+            nextEl: nextBtn,
+            prevEl: prevBtn
+          },
+          breakpoints: {
+            576: {
+              slidesPerView: 1.75,
+              spaceBetween: 20
+            },
+            768: {
+              slidesPerView: 2.2,
+              spaceBetween: 22
+            }
+          }
+        });
+      }
+
+      const handlePrevClick = () => { if (servicesSwiper) servicesSwiper.slidePrev(); };
+      const handleNextClick = () => { if (servicesSwiper) servicesSwiper.slideNext(); };
+      if (prevBtn) prevBtn.addEventListener("click", handlePrevClick);
+      if (nextBtn) nextBtn.addEventListener("click", handleNextClick);
+
+      return () => {
+        if (prevBtn) prevBtn.removeEventListener("click", handlePrevClick);
+        if (nextBtn) nextBtn.removeEventListener("click", handleNextClick);
+        if (servicesSwiper) {
+          servicesSwiper.destroy(true, true);
+          servicesSwiper = null;
+        }
+        servicesCon.classList.remove("swiper");
+        servicesRow.classList.remove("swiper-wrapper");
+        servicesRow.classList.add("row", "w-100");
+        slides.forEach((slide) => {
+          slide.classList.remove("swiper-slide");
+        });
+      };
     });
   }
 
@@ -304,6 +403,7 @@ window.addEventListener("mousemove", (e) => {
 // GSAP Ticker: This runs every frame (60fps+)
 // '0.15' is the delay/inertia. Increase it for a "heavier" feel.
 gsap.ticker.add(() => {
+    if (!cursor || window.innerWidth <= 991) return;
     const dt = 1.0 - Math.pow(1.0 - 0.15, gsap.ticker.deltaRatio()); 
     
     gsap.set(cursor, {
@@ -409,14 +509,50 @@ cursorInvertElements.forEach(el => {
 
     trackItems.forEach(item => {
       const idx = parseInt(item.getAttribute("data-index") || "0", 10);
+
+      // Inject mobile accordion poster image synced with tracks_poster_layer
+      const actionsEl = item.querySelector(".track_actions");
+      const matchingPoster = document.querySelector(`.tracks_poster_layer[data-track-index="${idx}"]`);
+      if (actionsEl && matchingPoster && !actionsEl.querySelector(".track_mobile_img")) {
+        const bgMatch = matchingPoster.style.backgroundImage.match(/url\(['"]?(.*?)['"]?\)/);
+        if (bgMatch && bgMatch[1]) {
+          const imgWrap = document.createElement("div");
+          imgWrap.className = "track_mobile_img d-lg-none";
+          const img = document.createElement("img");
+          img.src = bgMatch[1];
+          img.alt = item.querySelector(".track_name")?.textContent.trim() || "Track cover";
+          img.loading = "lazy";
+          imgWrap.appendChild(img);
+          const ytLink = document.createElement("a");
+          ytLink.href = item.getAttribute("data-yt") || "https://www.youtube.com";
+          ytLink.target = "_blank";
+          ytLink.rel = "noopener noreferrer";
+          ytLink.className = "track_center_play_btn";
+          ytLink.setAttribute("aria-label", "Watch on YouTube");
+          ytLink.innerHTML = '<i class="fa-solid fa-play"></i><span class="track_play_pulse"></span>';
+          imgWrap.appendChild(ytLink);
+          actionsEl.prepend(imgWrap);
+        }
+      }
       
       item.addEventListener("mouseenter", () => {
-        switchTrack(idx, item);
+        if (window.innerWidth > 991) {
+          switchTrack(idx, item);
+        }
       });
 
       item.addEventListener("click", (e) => {
         if (!e.target.closest(".track_link_btn") && !e.target.closest(".red_arrow_btn")) {
           switchTrack(idx, item);
+          if (window.innerWidth <= 991 && actionsEl && typeof bootstrap !== "undefined" && bootstrap.Collapse) {
+            const bsCollapse = bootstrap.Collapse.getOrCreateInstance(actionsEl, { toggle: false });
+            if (actionsEl.classList.contains("show")) {
+              bsCollapse.hide();
+              item.classList.remove("active");
+            } else {
+              bsCollapse.show();
+            }
+          }
         }
       });
     });
@@ -803,8 +939,37 @@ cursorInvertElements.forEach(el => {
       }
     });
   }
+
+  // Footer Back To Top Button Handler
+  const footerBackToTopBtn = document.getElementById("footerBackToTop");
+  if (footerBackToTopBtn) {
+    footerBackToTopBtn.addEventListener("click", () => {
+      if (typeof smoother !== "undefined" && smoother) {
+        smoother.scrollTo(0, true);
+      } else {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+      }
+    });
+  }
+
+  // Close mobile fullscreen menu when a navigation link is clicked
+  const navbarNav = document.getElementById("navbarNav");
+  if (navbarNav) {
+    const mobileMenuLinks = navbarNav.querySelectorAll(".nav-link, .mobile_menu_cta");
+    mobileMenuLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        if (window.innerWidth <= 991 && navbarNav.classList.contains("show")) {
+          if (typeof bootstrap !== "undefined" && bootstrap.Collapse) {
+            const bsCollapse = bootstrap.Collapse.getInstance(navbarNav) || new bootstrap.Collapse(navbarNav, { toggle: false });
+            bsCollapse.hide();
+          } else {
+            navbarNav.classList.remove("show");
+          }
+        }
+      });
+    });
+  }
 });
-
-
-
-
