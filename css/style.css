@@ -10,10 +10,30 @@
 /* ==========================================================================
    Base & General Styles
    ========================================================================== */
+html {
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
+}
+
 body {
   font-family: 'Matter' !important;
   background-color: #0c0c0f;
-  overflow-x: hidden;
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+}
+
+#smooth-wrapper {
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
+}
+
+#smooth-content {
+  width: 100%;
+  max-width: 100%;
 }
 
 /* ==========================================================================
@@ -405,6 +425,7 @@ a:hover .red_arrow_btn .button__icon-svg {
   width: 100%;
   min-height: 100vh;
   padding: 0 25px;
+  overflow: hidden;
 }
 
 .main_banner {
@@ -420,11 +441,12 @@ a:hover .red_arrow_btn .button__icon-svg {
   position: absolute;
   top: 0;
   left: 0;
-  width: 100vw;
+  width: 100%;
   height: 100vh;
   background: url(../images/hero_bg.jpg) center center no-repeat;
   background-size: cover;
   z-index: -1;
+  pointer-events: none;
 }
 
 .caption p {
@@ -436,7 +458,7 @@ a:hover .red_arrow_btn .button__icon-svg {
 .caption h4 {
   font-size: 25px;
   font-weight: 500;
-  color: #4a4e54;
+  color: #959595;
   margin-bottom: 0;
 }
 
@@ -1799,7 +1821,7 @@ a:hover .red_arrow_btn .button__icon-svg {
 }
 
 .contact_headline .text_highlight {
-  color: #9da3af;
+  color: #dbe078;
   font-weight: 600;
 }
 
@@ -1972,16 +1994,16 @@ a:hover .red_arrow_btn .button__icon-svg {
   transform: translateX(4px);
 }
 
-/* --- Part 2: Dark Bottom Footer --- */
+/* --- Part 2: Dark Bottom Footer (Modern Minimalist Structure) --- */
 .bottom_footer_block {
   position: relative;
   overflow: hidden;
-  background-color: #08080a;
-  padding: 90px 0 45px;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  background-color: #070709;
+  padding: 100px 0 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-.bottom_footer_block > .container {
+.bottom_footer_block > .container-fluid {
   position: relative;
   z-index: 2;
 }
@@ -2001,9 +2023,9 @@ a:hover .red_arrow_btn .button__icon-svg {
   opacity: 0;
   background: radial-gradient(
     circle,
-    rgba(255, 61, 0, 0.40) 0%,
-    rgba(255, 45, 0, 0.22) 20%,
-    rgba(255, 25, 10, 0.09) 42%,
+    rgba(255, 61, 0, 0.35) 0%,
+    rgba(255, 45, 0, 0.18) 20%,
+    rgba(255, 25, 10, 0.07) 42%,
     rgba(220, 15, 0, 0.02) 62%,
     transparent 78%
   );
@@ -2011,174 +2033,141 @@ a:hover .red_arrow_btn .button__icon-svg {
   will-change: transform, opacity;
 }
 
-/* --- Get In Touch Header (Email & Mobile) --- */
-.footer_touch_block {
-  margin-bottom: 60px;
+/* --- Column 1: Address & Contacts --- */
+.footer_info_group {
+  padding-right: 15px;
 }
 
-.footer_touch_label {
-  display: block;
-  font-size: 11.5px;
-  font-weight: 600;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  color: #7b8190;
-  margin-bottom: 10px;
-}
-
-.footer_touch_val {
-  display: inline-block;
-  font-size: clamp(22px, 3.2vw, 36px);
-  font-weight: 700;
-  color: #ffffff;
-  letter-spacing: -0.02em;
-  text-decoration: none;
-  line-height: 1.25;
-  transition: color 0.3s ease, transform 0.3s ease;
-}
-
-.footer_touch_val:hover {
-  color: #ff3d00;
-  transform: translateY(-2px);
-}
-
-.footer_touch_line {
-  width: 100%;
-  height: 1px;
-  background-color: rgba(255, 255, 255, 0.12);
-  margin-top: 28px;
-}
-
-.footer_brand_center {
-  max-width: 580px;
-  margin: 0 auto 50px;
-}
-
-.footer_center_logo {
-  max-width: 150px;
-  height: auto;
-}
-
-.footer_center_desc {
-  color: #8c9099;
-  font-size: 15.5px;
+.footer_info_line {
+  font-size: 20px;
   line-height: 1.6;
-  margin: 0;
+  color: #9ea2ac;
+  margin-bottom: 4px;
+  font-weight: 400;
+  font-family: 'Matter', sans-serif;
 }
 
-/* Pill Social Buttons */
-.footer_social_pills_row {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-bottom: 70px;
-}
-
-.footer_social_pill {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 160px;
-  padding: 12px 28px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  color: #ffffff !important;
-  font-size: 14.5px;
-  font-weight: 500;
-  transition: all 0.3s ease;
-}
-
-.footer_social_pill:hover {
-  background: #ffffff;
-  color: #0c0c0f !important;
-  border-color: #ffffff;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.12);
-}
-
-/* Nav Links & Newsletter */
-.footer_links_newsletter_row {
-  padding-bottom: 50px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  margin-bottom: 35px;
-}
-
-.footer_column_title {
-  font-size: 16px;
-  font-weight: 600;
+.footer_info_link {
   color: #ffffff;
-  letter-spacing: -0.01em;
+  text-decoration: none;
+  transition: color 0.25s ease, transform 0.25s ease;
+  display: inline-block;
 }
 
-.footer_nav_list {
+.footer_info_link:hover {
+  color: #ff3d00;
+  transform: translateX(2px);
+}
+
+/* --- Column 2: Navigation Links --- */
+.footer_simple_nav {
   list-style: none;
   padding: 0;
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
 }
 
-.footer_nav_list a {
-  color: #8c9099;
-  font-size: 14.5px;
+.footer_simple_nav li a {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
   transition: all 0.25s ease;
   display: inline-block;
-}
-
-.footer_nav_list a:hover {
-  color: #ffffff;
-  transform: translateX(3px);
-}
-
-/* Newsletter Input */
-.subscribe_input_wrapper {
-  display: flex;
-  align-items: center;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  padding-bottom: 8px;
-  transition: border-color 0.3s ease;
-}
-
-.subscribe_input_wrapper:focus-within {
-  border-bottom-color: #ffcc00;
-}
-
-.subscribe_input {
-  background: transparent;
-  border: none;
-  color: #ffffff;
-  font-size: 15px;
-  width: 100%;
-  outline: none;
   font-family: 'Matter', sans-serif;
 }
 
-.subscribe_input::placeholder {
-  color: #555861;
+.footer_simple_nav li a:hover {
+  color: #ff3d00;
+  transform: translateX(4px);
 }
 
-.subscribe_submit_btn {
-  background: transparent;
-  border: none;
+/* --- Column 3: Large Headline & Description (Right-Aligned) --- */
+.footer_statement_wrap {
+  max-width: 680px;
+}
+
+.footer_statement_title {
+  font-family: 'Matter', sans-serif;
+  font-size: clamp(34px, 4.3vw, 64px);
+  font-weight: 700;
+  line-height: 1.08;
   color: #ffffff;
-  font-size: 16px;
+  letter-spacing: -0.035em;
+  margin-bottom: 24px;
+}
+
+.footer_statement_desc {
+  font-size: 13px;
+  color: #8c9099;
+  max-width: 520px;
+  margin-bottom: 0;
+  font-family: 'Matter', sans-serif;
+}
+
+/* --- Bottom Row: Social Circles & Copyright / Back to Top --- */
+.footer_bottom_row {
+  margin-top: 85px;
+}
+
+.footer_social_circles {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer_circle_icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.footer_circle_icon:hover {
+  background: #ff3d00;
+  border-color: #ff3d00;
+  color: #ffffff !important;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(255, 61, 0, 0.35);
+}
+
+.footer_copyright_modern {
+  font-size: 14px;
+  color: #7b7f88;
+  font-family: 'Matter', sans-serif;
+}
+
+.footer_back_to_top {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #141418;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
   cursor: pointer;
-  padding: 4px 8px;
-  transition: transform 0.3s ease, color 0.3s ease;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-.subscribe_submit_btn:hover {
-  color: #ffcc00;
-  transform: translate(2px, -2px);
-}
-
-/* Copyright Bottom */
-.footer_copyright_bottom p {
-  font-size: 13.5px;
-  color: #60646e;
+.footer_back_to_top:hover {
+  background: #ff3d00;
+  border-color: #ff3d00;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(255, 61, 0, 0.35);
 }
 
 /* ==========================================================================
@@ -2461,11 +2450,91 @@ a:hover .red_arrow_btn .button__icon-svg {
   color: #ffcc00;
 }
 
+.footer-logo{
+ width: 120px;
+ margin-bottom: 25px;
+}
 
 
+/* Centered Animated Play Button on Active Track Image */
+.track_center_play_btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: rgba(255, 61, 0, 0.9);
+  color: #ffffff !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  z-index: 4;
+  text-decoration: none;
+  box-shadow: 0 12px 32px rgba(255, 61, 0, 0.45);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s ease;
+}
+
+.track_center_play_btn i {
+  margin-left: 3px;
+  position: relative;
+  z-index: 2;
+}
+
+.track_center_play_btn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  background: #ff3d00;
+}
+
+.track_play_pulse {
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 61, 0, 0.65);
+  animation: trackPlayPulse 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+  pointer-events: none;
+}
+
+@keyframes trackPlayPulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.track_mobile_img {
+  position: relative;
+}
 
 
+/* Floating WhatsApp Button */
+.floating_whatsapp_btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #ffffff !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  z-index: 10000;
+  text-decoration: none;
+  box-shadow: 0 10px 28px rgba(37, 211, 102, 0.35);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+}
 
-
-
-
+.floating_whatsapp_btn:hover {
+  transform: translateY(-4px) scale(1.06);
+  box-shadow: 0 14px 34px rgba(37, 211, 102, 0.5);
+  color: #ffffff !important;
+}
