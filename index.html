@@ -78,25 +78,95 @@
   <!-- Sticky Bottom Screen Blur Gradient Line -->
   <div class="sticky_bottom_blur_line" aria-hidden="true"></div>
 
-  <div id="preloader">
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/94778298119" target="_blank" rel="noopener noreferrer" class="floating_whatsapp_btn cursor-scale" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- <div id="preloader">
     <div class="preloader-content">
           <div class="loader-line"></div>
           <div class="loader-text">LOADING</div>
       </div>
-  </div>
+  </div> -->
 
   <!-- Fixed Social Links (Stays fixed to screen, does not scroll with page) -->
   <div class="fixed_social_wrapper" id="fixedSocialWrapper">
     <div class="container-fluid">
       <div class="row">
-        <div class="col-5"></div>
-        <div class="col-7 d-flex align-items-center pt-3">
+        <div class="col-xl-12 col-lg-12 d-flex align-items-center pt-3">
           <div class="social_links d-flex align-items-center justify-content-center cursor-scale" id="siteFixedSocials">
             <p class="mb-0 text-light">Socials &nbsp; |</p>
             <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
             <a href="#"><i class="fab fa-tiktok"></i></a>
             <a href="#"><i class="fa-brands fa-instagram"></i></a>
             <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Mobile Offcanvas Menu -->
+  <div class="offcanvas offcanvas-end full_screen_offcanvas d-lg-none" tabindex="-1" id="mobileOffcanvas" aria-labelledby="mobileOffcanvasLabel">
+    <div class="offcanvas-header">
+      <img src="images/logo.png" alt="Asitha" class="offcanvas_logo" id="mobileOffcanvasLabel">
+      <button type="button" class="offcanvas_close_btn" data-bs-dismiss="offcanvas" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between">
+      <div class="offcanvas_nav_wrap my-auto">
+        <span class="offcanvas_section_label">✦ Navigation</span>
+        <ul class="offcanvas_nav_list list-unstyled">
+          <li>
+            <a class="offcanvas_nav_link active" href="index.html">
+              <span class="offcanvas_nav_index">{ 01 }</span>
+              <span class="offcanvas_nav_text">Home</span>
+            </a>
+          </li>
+          <li>
+            <a class="offcanvas_nav_link" href="#about">
+              <span class="offcanvas_nav_index">{ 02 }</span>
+              <span class="offcanvas_nav_text">About Asitha</span>
+            </a>
+          </li>
+          <li>
+            <a class="offcanvas_nav_link" href="#played-tracks">
+              <span class="offcanvas_nav_index">{ 03 }</span>
+              <span class="offcanvas_nav_text">Tracks</span>
+            </a>
+          </li>
+          <li>
+            <a class="offcanvas_nav_link" href="#updates">
+              <span class="offcanvas_nav_index">{ 04 }</span>
+              <span class="offcanvas_nav_text">News &amp; Updates</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="offcanvas_cta_wrap">
+          <a href="#contact" class="offcanvas_book_btn offcanvas_cta">
+            <span>Book Performance</span>
+            <svg class="ms-2" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="12">
+              <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="offcanvas_footer w-100">
+        <div class="offcanvas_contact_grid">
+          <div>
+            <span class="offcanvas_contact_label">Direct Inquiries</span>
+            <a href="mailto:asithaflute@gmail.com" class="offcanvas_contact_link">asithaflute@gmail.com</a>
+            <a href="tel:+94778298119" class="offcanvas_contact_link">+94 77 82 98 119</a>
+          </div>
+          <div class="offcanvas_socials">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
           </div>
         </div>
       </div>
@@ -115,35 +185,53 @@
           <div class="container-fluid d-flex flex-column justify-content-between main_banner">
             <!-- nav bar -->
             <div class="row">
-              <div class="col-5"></div>
-              <div class="col-7 d-flex justify-content-between align-items-center pt-3">
+              <div class="col-xl-12 col-lg-12 col-12 d-flex justify-content-between align-items-center pt-3">
   
                 <!-- In-flow placeholder to preserve header_nav & button alignment -->
                 <div class="social_links_placeholder" style="width: 175px; height: 20px; visibility: hidden;" aria-hidden="true"></div>
   
-                <nav class="navbar navbar-expand-lg navbar-dark header_nav cursor-scale">
-                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                  </button>
-                  <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav">
-                      <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home &nbsp; |</a>
-                      </li>
-                      <li class="nav-item">
-                        <a class="nav-link" href="#">About Asitha &nbsp; |</a>
-                      </li>
-                      <li class="nav-item">
-                        <a class="nav-link" href="#">Tracks</a>
-                      </li>
-                    </ul>
-                  </div>
-                </nav>
-  
-                <a href="#contact" class="cursor-scale">
-                  <button class="btn btn-underline">Book Performance</button>
-                </a>
+                <div class="d-flex align-items-center gap-lg-5 gap-3">
+                  <nav class="navbar navbar-expand-lg navbar-dark header_nav cursor-scale">
+                    <button class="navbar-toggler hamburger-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileOffcanvas"
+                      aria-controls="mobileOffcanvas" aria-expanded="false" aria-label="Toggle navigation">
+                      <svg viewBox="0 0 32 32" class="hamburger-svg" aria-hidden="true">
+                        <path
+                          d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22"
+                          class="hamburger-line hamburger-line-top-bottom"
+                        ></path>
+                        <path d="M7 16 27 16" class="hamburger-line"></path>
+                      </svg>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                      <ul class="navbar-nav">
+                        <li class="nav-item">
+                          <a class="nav-link active" aria-current="page" href="index.html">Home<span class="d-none d-lg-inline"> &nbsp; |</span></a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#about">About Asitha<span class="d-none d-lg-inline"> &nbsp; |</span></a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#played-tracks">Tracks<span class="d-none d-lg-inline"> &nbsp; |</span></a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#updates">News &amp; Updates</a>
+                        </li>
+                      </ul>
+                      <div class="mobile_menu_footer d-lg-none">
+                        <a href="#contact" class="btn btn-underline red_arrow_btn mobile_menu_cta">
+                          Book Performance
+                          <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
+                            <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
+                          </svg>
+                        </a>
+                      </div>
+                    </div>
+                  </nav>
+    
+                  <a href="#contact" class="cursor-scale booking-link">
+                    <button class="btn btn-underline">Book Performance</button>
+                  </a>
+                </div>
               </div>
             </div>
             <!-- nav bar -->
@@ -152,8 +240,8 @@
   
             <!-- caption -->
             <div class="row h-100">
-              <div class="col-9 d-flex align-items-end">
-                <div class="caption mb-4">
+              <div class="col-lg-9 col-md-7 d-flex align-items-end hero_text">
+                <div class="caption mb-md-4 mb-0">
                   <img src="images/logo.png" alt="Asitha" class="header_logo">
                   <p>Hi there! this is</p>
                   <h4><span class="text-light">Asitha</span> Senevirathne</h4>
@@ -167,7 +255,7 @@
                   </div>
                 </div>
               </div>
-              <div class="col-3 d-flex flex-column justify-content-end position-relative gap-5">
+              <div class="col-lg-3 col-md-5 d-flex flex-column justify-content-end position-relative gap-5">
                 <div class="circle_text">
                   <div class="circle_img"></div>
                   <div class="text">
@@ -178,11 +266,13 @@
                 </div>
   
                 <div class="caption mb-3">
-                  <p>Blending centuries-old bansuri traditions with modern acoustic arrangements to craft unforgettable musical journeys across the globe.</p>
-                  <hr class="text-light">
+                    <p class="d-none d-md-block">Blending centuries-old bansuri traditions with modern acoustic arrangements to craft unforgettable musical journeys across the globe.</p>
+                    <hr class="text-light">
   
                   <div>
-  
+
+                    <p class="fw-bold d-block d-md-none">Watch and Listen on</p>
+
                     <span class="stream_icon ms-1">
                       <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-youtube"></i>
@@ -221,7 +311,7 @@
           <!-- about us section -->
           <div class="containet-fluide about_con" id="about">
             <div class="row px-4">
-              <div class="col-6">
+              <div class="col-lg-6 d-none d-lg-block">
   
                 <div class="row p-0">
                   <div class="col-6 p-0">
@@ -291,7 +381,7 @@
                   </div>
                 </div>
               </div>
-              <div class="col-6">
+              <div class="col-lg-6 col-12">
                 <h4 class="color_change">Asitha Senevirathne is an acclaimed Sri Lankan instrumentalist and bansuri maestro, celebrated for weaving ancient classical ragas with evocative cinematic sensibilities. Through years of mastery over Eastern bamboo flutes, Western classical woodwinds, and modern acoustic arrangements, his sound has resonated across leading concert stages, critically acclaimed studio productions, and high-profile film scores.
 
                   Every performance is an intimate dialogue between breath and spirit—whether harmonizing with full orchestras, elevating sacred wedding vows, or headlining contemporary fusion concerts worldwide.
@@ -331,12 +421,21 @@
   
       <!-- text sec -->
   
-      <div class="container-fluid" id="services">
+      <div class="container-fluid services_section" id="services">
         <div class="row">
           <div class="offset-xl-5 col-xl-7 clusterBurrowing">
               <div class="animate_text paralax_eff mb-4">
                 <h2>Musical Services</h2>
                 <p class="gray_text">Tailored instrumental flute performances, studio recordings, and bespoke soundscapes for discerning occasions.</p>
+                <div class="mt-3 d-lg-none">
+                  <a href="#contact">
+                    <button type="button" class="btn btn-underline red_arrow_btn cursor-scale">View All Services 
+                      <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
+                        <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
+                      </svg>
+                    </button>
+                  </a>
+                </div>
               </div>
           </div>
         </div>
@@ -349,8 +448,16 @@
       <!-- Services sec -->
       <div class="services_wrapper" style="overflow-x: hidden;">
         <div class="container-fluid services_con d-flex align-items-center" style="height: 100vh;">
+          <div class="services_swiper_nav d-lg-none">
+            <button type="button" class="services_swiper_btn services_swiper_prev" aria-label="Previous service">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button type="button" class="services_swiper_btn services_swiper_next" aria-label="Next service">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
           <div class="row flex-nowrap services_scroll_row w-100 m-0">
-            <div class="col-8 col-md-3 flex-shrink-0">
+            <div class="col-12 col-sm-6 col-md-6 col-lg-5 col-xl-3 flex-shrink-0">
                 <div class="services_div">
                   <div class="services_bg" style="background-image: url('images/wedding.jpg');"></div>
                   <div class="services_content">
@@ -373,7 +480,7 @@
                   </div>
                 </div>
             </div>
-            <div class="col-8 col-md-3 flex-shrink-0">
+            <div class="col-12 col-sm-6 col-md-6 col-lg-5 col-xl-3 flex-shrink-0">
                 <div class="services_div">
                   <div class="services_bg" style="background-image: url('images/engagement.jpg');"></div>
                   <div class="services_content">
@@ -396,7 +503,7 @@
                   </div>
                 </div>
             </div>
-            <div class="col-8 col-md-3 flex-shrink-0">
+            <div class="col-12 col-sm-6 col-md-6 col-lg-5 col-xl-3 flex-shrink-0">
                 <div class="services_div">
                   <div class="services_bg" style="background-image: url('images/nikkah.jpg');"></div>
                   <div class="services_content">
@@ -419,7 +526,7 @@
                   </div>
                 </div>
             </div>
-            <div class="col-8 col-md-3 flex-shrink-0">
+            <div class="col-12 col-sm-6 col-md-6 col-lg-5 col-xl-3 flex-shrink-0">
                 <div class="services_div">
                   <div class="services_bg" style="background-image: url('images/opening.jpg');"></div>
                   <div class="services_content">
@@ -442,7 +549,7 @@
                   </div>
                 </div>
             </div>
-            <div class="col-8 col-md-3 flex-shrink-0">
+            <div class="col-12 col-sm-6 col-md-6 col-lg-5 col-xl-3 flex-shrink-0">
                 <div class="services_div">
                   <div class="services_bg" style="background-image: url('images/corporate.jpg');"></div>
                   <div class="services_content">
@@ -465,7 +572,7 @@
                   </div>
                 </div>
             </div>
-            <div class="col-8 col-md-3 flex-shrink-0">
+            <div class="col-12 col-sm-6 col-md-6 col-lg-5 col-xl-3 flex-shrink-0">
                 <div class="services_div link_div">
                   <a href="" class="cursor-scale">
                     <h2>
@@ -503,7 +610,7 @@
         <div class="container-fluid px-lg-5 px-3">
           
           <!-- Header Area matching screenshot -->
-          <div class="tracks_header_row row align-items-end mb-5 justify-content-center">
+          <div class="tracks_header_row row align-items-end mb-2 mb-lg-5 justify-content-center">
             <div class="col-lg-2 col-md-3 mb-3 mb-md-0">
               <div class="tracks_eyebrow">
                 <span class="sparkle_icon">✦</span>
@@ -516,13 +623,22 @@
                 A curated selection of studio recordings, live collaborations, and acoustic flute instrumentals performed and arranged by Asitha.
               </p>
             </div>
+            <div class="col-lg-2 col-md-3 text-md-end d-flex align-items-center justify-content-md-end">
+              <a href="#played-tracks">
+                <button type="button" class="btn btn-underline red_arrow_btn cursor-scale">All Tracks 
+                  <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
+                    <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
+                  </svg>
+                </button>
+              </a>
+            </div>
           </div>
 
           <!-- 2-Column Content Grid -->
           <div class="row align-items-stretch g-4 g-lg-5">
             
             <!-- Left Column: Visual Showcase Card -->
-            <div class="col-lg-5 col-md-5">
+            <div class="col-lg-5 col-md-5 d-none d-md-block">
               <div class="tracks_showcase_card">
                 <!-- Stacked Image Layers for Smooth Cross-Fade -->
                 <div class="tracks_poster_layer active" data-track-index="0" style="background-image: url('images/mandodari.jpg');"></div>
@@ -530,6 +646,11 @@
                 <div class="tracks_poster_layer" data-track-index="2" style="background-image: url('images/nuba.webp');"></div>
                 <div class="tracks_poster_layer" data-track-index="3" style="background-image: url('images/ehemadewal.jpg');"></div>
                 <div class="tracks_poster_layer" data-track-index="4" style="background-image: url('images/ceylon.jpg');"></div>
+
+                <a href="https://www.youtube.com/results?search_query=Asitha+Senevirathne+Mandodari" target="_blank" rel="noopener noreferrer" class="track_center_play_btn cursor-scale d-lg-none" id="trackShowcasePlayBtn" aria-label="Watch on YouTube">
+                  <i class="fa-solid fa-play"></i>
+                  <span class="track_play_pulse"></span>
+                </a>
 
                 <div class="tracks_poster_overlay">
                   <div class="poster_caption_content">
@@ -543,12 +664,12 @@
             </div>
 
             <!-- Right Column: Interactive Track Rows -->
-            <div class="col-lg-7 col-md-7">
-              <div class="tracks_list">
+            <div class="col-lg-7 col-12">
+              <div class="tracks_list" id="tracksAccordion">
 
                 <!-- Track 01 -->
                 <div class="track_item active" 
-                     data-index="0"
+                     data-index="0" data-yt="https://www.youtube.com/results?search_query=Asitha+Senevirathne+Mandodari"
                      data-title="Mandodari"
                      data-desc="Iconic cinematic bansuri melodies interwoven with ambient rhythms and evocative traditional motifs.">
                   <div class="track_left">
@@ -556,15 +677,15 @@
                     <div class="track_info">
                       <h3 class="track_name">Mandodari (මන්දෝදරී)</h3>
                       <p class="track_meta">
-                        <span class="collab_text">COLLABORATION</span>
+                        <span class="collab_text">Collaboration</span>
                         <strong class="collab_artist">feat. Tharindu Damsara</strong>
                       </p>
                     </div>
                   </div>
-                  <div class="track_actions">
-                    <a href="">
+                  <div class="track_actions collapse d-lg-block show" id="trackCollapse0" data-bs-parent="#tracksAccordion">
+                    <a href="" class="d-none d-lg-inline-block">
                       <button class="btn btn-underline red_arrow_btn">Watch Now 
-                        <svg class="ms-1" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="button__icon-svg" width="10">
+                        <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
                           <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
                         </svg>
                       </button>
@@ -574,7 +695,7 @@
 
                 <!-- Track 02 -->
                 <div class="track_item" 
-                     data-index="1"
+                     data-index="1" data-yt="https://www.youtube.com/results?search_query=Asitha+Senevirathne+Niwenna"
                      data-title="Niwenna"
                      data-desc="Soulful acoustic flute lines delivering tranquil emotional depth, warmth, and spiritual resonance.">
                   <div class="track_left">
@@ -587,10 +708,10 @@
                       </p>
                     </div>
                   </div>
-                  <div class="track_actions">
-                    <a href="">
+                  <div class="track_actions collapse d-lg-block" id="trackCollapse1" data-bs-parent="#tracksAccordion">
+                    <a href="" class="d-none d-lg-inline-block">
                       <button class="btn btn-underline red_arrow_btn">Watch Now 
-                        <svg class="ms-1" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="button__icon-svg" width="10">
+                        <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
                           <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
                         </svg>
                       </button>
@@ -600,7 +721,7 @@
 
                 <!-- Track 03 -->
                 <div class="track_item" 
-                     data-index="2"
+                     data-index="2" data-yt="https://www.youtube.com/results?search_query=Asitha+Senevirathne+Nuba"
                      data-title="Nuba"
                      data-desc="Original solo acoustic flute composition exploring emotive microtones and meditative breath phrasing.">
                   <div class="track_left">
@@ -612,10 +733,10 @@
                       </p>
                     </div>
                   </div>
-                  <div class="track_actions">
-                    <a href="">
+                  <div class="track_actions collapse d-lg-block" id="trackCollapse2" data-bs-parent="#tracksAccordion">
+                    <a href="" class="d-none d-lg-inline-block">
                       <button class="btn btn-underline red_arrow_btn">Watch Now 
-                        <svg class="ms-1" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="button__icon-svg" width="10">
+                        <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
                           <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
                         </svg>
                       </button>
@@ -625,7 +746,7 @@
 
                 <!-- Track 04 -->
                 <div class="track_item" 
-                     data-index="3"
+                     data-index="3" data-yt="https://www.youtube.com/results?search_query=Asitha+Senevirathne+Ehema+Dewal"
                      data-title="Ehema Dewal"
                      data-desc="Haunting bansuri accompaniment weaving through poetic storytelling and warm acoustic orchestration.">
                   <div class="track_left">
@@ -638,10 +759,10 @@
                       </p>
                     </div>
                   </div>
-                  <div class="track_actions">
-                    <a href="">
+                  <div class="track_actions collapse d-lg-block" id="trackCollapse3" data-bs-parent="#tracksAccordion">
+                    <a href="" class="d-none d-lg-inline-block">
                       <button class="btn btn-underline red_arrow_btn">Watch Now 
-                        <svg class="ms-1" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="button__icon-svg" width="10">
+                        <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
                           <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
                         </svg>
                       </button>
@@ -651,7 +772,7 @@
 
                 <!-- Track 05 -->
                 <div class="track_item" 
-                     data-index="4"
+                     data-index="4" data-yt="https://www.youtube.com/results?search_query=Asitha+Senevirathne+Ceylon"
                      data-title="Ceylon Serenade"
                      data-desc="Virtuosic instrumental flute rendition honoring traditional Ceylon classical motifs and serenity.">
                   <div class="track_left">
@@ -663,10 +784,10 @@
                       </p>
                     </div>
                   </div>
-                  <div class="track_actions">
-                    <a href="">
+                  <div class="track_actions collapse d-lg-block" id="trackCollapse4" data-bs-parent="#tracksAccordion">
+                    <a href="" class="d-none d-lg-inline-block">
                       <button class="btn btn-underline red_arrow_btn">Watch Now 
-                        <svg class="ms-1" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="button__icon-svg" width="10">
+                        <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
                           <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
                         </svg>
                       </button>
@@ -689,9 +810,9 @@
       <!-- pera -->
 
       <div class="container-fluid">
-        <div class="row px-4">
+        <div class="row px-md-4">
           <div class="col-md-6 clusterBurrowing">
-              <div class="animate_text paralax_eff mt-0">
+              <div class="animate_text paralax_eff mt-0 desc_mb">
 
                 <div class="tracks_eyebrow">
                   <span class="sparkle_icon">✦</span>
@@ -807,20 +928,20 @@
 
       <section class="testimonial_section">
         <div class="container-fluid px-lg-5 px-3">
-          <div class="tracks_header_row row align-items-end mb-5 justify-content-between">
-            <div class="col-lg-2 col-md-3 mb-3 mb-md-0">
+          <div class="tracks_header_row row align-items-end mb-5 justify-content-between testi_heading">
+            <div class="col-xl-2 col-lg-2 col-md-3 col-sm-3 mb-3 mb-md-0">
               <div class="tracks_eyebrow">
                 <span class="sparkle_icon">✦</span>
                 <span>Testimonials</span>
               </div>
             </div>
-            <div class="col-lg-4 col-md-6 mb-3 mb-md-0">
+            <div class="col-lg-4 col-lg-5 col-md-7 col-sm-7 mb-3 mb-md-0">
               <h2 class="testimonial_title mb-2">Clients Testimonials</h2>
               <p class="tracks_subtitle mb-0">
                 Hear what music producers, event organizers, and directors say about collaborating with Asitha.
               </p>
             </div>
-            <div class="col-lg-4 col-md-3 mb-3 mb-md-0 d-flex justify-content-md-end">
+            <div class="col-xl-4 col-lg-3 col-md-2 col-sm-2 mb-3 mb-md-0 d-flex justify-content-end">
               <div class="testimonial_nav_arrows d-flex align-items-center gap-3">
                 <button type="button" class="testimonial_nav_btn testimonial_prev_btn cursor-scale" aria-label="Previous Testimonial">
                   <i class="fa-solid fa-chevron-left"></i>
@@ -979,14 +1100,14 @@
               </div>
             </div>
             <div class="col-lg-7 col-md-5 mb-3 mb-md-0 clusterBurrowing">
-              <div class="animate_text paralax_eff mt-0">
+              <div class="animate_text paralax_eff mt-0 news_heading">
                 <h2>Latest Happenings</h2>
               <p class="tracks_subtitle mb-0">Upcoming live concerts, retrospective performance highlights, and newly premiered music releases.</p>
               </div>
             </div>
 
             <div class="col-lg-2 col-md-3 text-md-end d-flex align-items-center justify-content-md-end gap-3 flex-wrap">
-              <a href="updates.html">
+              <a href="#updates">
                 <button class="btn btn-underline red_arrow_btn cursor-scale">All Updates 
                   <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
                     <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
@@ -1105,7 +1226,7 @@
                     <div class="news_badge_extra">
                       <span class="badge_pill"><i class="fa-solid fa-camera me-1"></i> Archived Gallery & Audio</span>
                     </div>
-                    <a href="updates.html">
+                    <a href="#updates">
                       <button type="button" class="btn btn-underline red_arrow_btn cursor-scale">Performance Recap 
                         <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
                           <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
@@ -1246,105 +1367,86 @@
           </div>
         </div>
 
-        <!-- Part 2: Dark Bottom Footer -->
+        <!-- Part 2: Dark Bottom Footer (Modern Minimalist Structure) -->
         <div class="bottom_footer_block">
           <!-- Gradient Red Jelly Background Circle (Follows Cursor) -->
           <div class="footer_cursor_jelly" aria-hidden="true"></div>
-          <div class="container">
-            <!-- Get In Touch (Email & Mobile) -->
-            <div class="footer_touch_block">
-              <div class="row g-4 align-items-end">
-                <div class="col-lg-7 col-md-6">
-                  <span class="footer_touch_label">GET IN TOUCH</span>
-                  <a href="mailto:asithaflute@gmail.com" class="footer_touch_val cursor-scale">
-                    asithaflute@gmail.com
-                  </a>
-                </div>
-                <div class="col-lg-5 col-md-6 text-md-end">
-                  <span class="footer_touch_label">CALL / WHATSAPP</span>
-                  <a href="tel:+94778298119" class="footer_touch_val cursor-scale">
-                    +94 77 82 98 119
-                  </a>
-                </div>
-              </div>
-              <div class="footer_touch_line"></div>
-            </div>
-
-            
-            <!-- Brand & Intro -->
-            <div class="footer_brand_center text-center">
-              <a href="#" class="cursor-scale d-inline-block mb-3">
-                <img src="images/logo.png" alt="Asitha" class="footer_center_logo">
-              </a>
-              <p class="footer_center_desc">
-                A captivating musical journey blending classical flutes, contemporary fusion, and timeless instrumentals.
-              </p>
-            </div>
-
-            <!-- Pill Social Buttons Row -->
-            <div class="footer_social_pills_row">
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer_social_pill cursor-scale">
-                <i class="fa-brands fa-instagram me-2"></i> Instagram
-              </a>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer_social_pill cursor-scale">
-                <i class="fa-brands fa-youtube me-2"></i> YouTube
-              </a>
-              <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="footer_social_pill cursor-scale">
-                <i class="fa-brands fa-spotify me-2"></i> Spotify
-              </a>
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer_social_pill cursor-scale">
-                <i class="fa-brands fa-facebook-f me-2"></i> Facebook
-              </a>
-            </div>
-
-            <!-- Nav Links & Newsletter Subscription Row -->
-            <div class="row footer_links_newsletter_row align-items-start">
-              <div class="col-lg-7 col-md-7 mb-5 mb-md-0">
-                <h6 class="footer_column_title mb-4">Quick Navigation</h6>
-                <div class="row g-3">
-                  <div class="col-4">
-                    <ul class="footer_nav_list">
-                      <li><a href="#" class="cursor-scale">Home</a></li>
-                      <li><a href="#" class="cursor-scale">About Asitha</a></li>
-                      <li><a href="#" class="cursor-scale">Biography</a></li>
-                    </ul>
+          
+          <div class="container-fluid px-xxl-5 px-lg-5 px-md-4 px-3">
+            <!-- Main 3-Column Content Row -->
+            <div class="row footer_modern_row g-4 align-items-start">
+              
+              <!-- Column 1: Address & Contacts -->
+              <div class="col-lg-3 col-md-4 col-sm-6 mb-4 mb-md-0">
+                <div class="footer_info_group">
+                  <div class="footer_address_subgroup">
+                    <p class="text-muted mb-0">Colombo, Sri Lanka</p>
+                    <p class="text-muted">Available for Global Tours</p>
                   </div>
-                  <div class="col-4">
-                    <ul class="footer_nav_list">
-                      <li><a href="#" class="cursor-scale">Tracks</a></li>
-                      <li><a href="#updates" class="cursor-scale">News & Updates</a></li>
-                      <li><a href="#" class="cursor-scale">Concerts</a></li>
-                    </ul>
-                  </div>
-                  <div class="col-4">
-                    <ul class="footer_nav_list">
-                      <li><a href="#" class="cursor-scale">Testimonials</a></li>
-                      <li><a href="#" class="cursor-scale">Press Kit</a></li>
-                      <li><a href="#contact" class="cursor-scale">Contact</a></li>
-                    </ul>
+                  <div class="footer_contact_subgroup mt-4 pt-1">
+                    <p class="footer_info_line mb-1">
+                      <a href="mailto:asithaflute@gmail.com" class="footer_info_link cursor-scale">asithaflute@gmail.com</a>
+                    </p>
+                    <p class="footer_info_line mb-0">
+                      <a href="tel:+94778298119" class="footer_info_link cursor-scale">+94 77 82 98 119</a>
+                    </p>
                   </div>
                 </div>
               </div>
 
-              <!-- Newsletter Subscription Column -->
-              <div class="col-lg-5 col-md-5">
-                <div class="footer_newsletter_box">
-                  <h6 class="footer_column_title mb-4">Stay connected w/ me.</h6>
-                  <form class="footer_subscribe_form" onsubmit="event.preventDefault();">
-                    <div class="subscribe_input_wrapper">
-                      <input type="email" class="subscribe_input" placeholder="Enter your email" required>
-                      <button type="submit" class="subscribe_submit_btn cursor-scale" aria-label="Subscribe">
-                        <i class="fa-solid fa-arrow-trend-up"></i>
-                      </button>
-                    </div>
-                  </form>
+              <!-- Column 2: Navigation Links -->
+              <div class="col-lg-3 col-md-3 col-sm-6 mb-4 mb-md-0">
+                <ul class="footer_simple_nav">
+                  <li><a href="index.html" class="cursor-scale">Home</a></li>
+                  <li><a href="#about" class="cursor-scale">About Asitha</a></li>
+                  <li><a href="#played-tracks" class="cursor-scale">Music &amp; Tracks</a></li>
+                  <li><a href="#updates" class="cursor-scale">News &amp; Updates</a></li>
+                  <li><a href="#contact" class="cursor-scale">Contact &amp; Bookings</a></li>
+                </ul>
+              </div>
+
+              <!-- Column 3: Big Statement Headline & Description (Right-Aligned) -->
+              <div class="col-lg-6 col-md-5 text-lg-end text-start mt-3 mt-md-0">
+                <div class="footer_statement_wrap ms-lg-auto">
+                  <img class="footer-logo" src="images/logo.png" alt="">
+                  <h3>
+                    Breathing soul &amp; harmony<br>into timeless melodies
+                  </h3>
+                  <p class="footer_statement_desc ms-lg-auto">
+                    A captivating musical journey blending classical flutes, contemporary fusion, and ambient acoustic soundscapes for celebrations, concerts, and recordings worldwide.
+                  </p>
                 </div>
               </div>
+
             </div>
 
-            <!-- Copyright Line -->
-            <div class="footer_copyright_bottom text-center">
-              <p class="mb-0">© 2026 Asitha Senevirathne. All Rights Reserved.</p>
+            <!-- Bottom Row: Social Icons (Left), Copyright & Back to Top (Right) -->
+            <div class="footer_bottom_row d-flex flex-wrap align-items-center justify-content-between">
+              
+              <!-- Circular Social Icons -->
+              <div class="footer_social_circles d-flex align-items-center gap-2">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="YouTube">
+                  <i class="fa-brands fa-youtube"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="Spotify">
+                  <i class="fa-brands fa-spotify"></i>
+                </a>
+              </div>
+
+              <!-- Copyright & Back to Top Button -->
+              <div class="footer_right_tools d-flex align-items-center gap-4 ms-auto mt-3 mt-sm-0">
+                <p class="footer_copyright_modern mb-0">© 2026 Asitha Senevirathne. All Rights Reserved.</p>
+                <button type="button" class="footer_back_to_top cursor-scale" id="footerBackToTop" aria-label="Back to top">
+                  <i class="fa-solid fa-chevron-up"></i>
+                </button>
+              </div>
+
             </div>
 
           </div>
