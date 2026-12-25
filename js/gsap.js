@@ -940,10 +940,163 @@ cursorInvertElements.forEach(el => {
     });
   }
 
-  // Footer Back To Top Button Handler
-  const footerBackToTopBtn = document.getElementById("footerBackToTop");
-  if (footerBackToTopBtn) {
-    footerBackToTopBtn.addEventListener("click", () => {
+  // About Page Stats Count-Up Animation (0 -> target)
+  const aboutStatNums = document.querySelectorAll(".about_stat_num");
+  if (aboutStatNums.length > 0) {
+    aboutStatNums.forEach((el) => {
+      const raw = el.textContent.trim();
+      const target = parseInt(raw.replace(/\D/g, ""), 10) || 0;
+      const suffix = raw.replace(/[0-9]/g, "");
+      const counter = { val: 0 };
+      el.textContent = "0" + suffix;
+
+      gsap.to(counter, {
+        val: target,
+        duration: 1.8,
+        ease: "power2.out",
+        scrollTrigger: {
+          trigger: el,
+          start: "top 85%",
+          once: true
+        },
+        onUpdate: () => {
+          el.textContent = Math.round(counter.val) + suffix;
+        }
+      });
+    });
+  }
+
+  // About Page Full-Width Banner Inner Image Parallax
+  const aboutParallaxImg = document.querySelector(".about_parallax_img");
+  if (aboutParallaxImg) {
+    gsap.fromTo(
+      aboutParallaxImg,
+      { yPercent: -12 },
+      {
+        yPercent: 12,
+        ease: "none",
+        scrollTrigger: {
+          trigger: ".about_parallax_banner",
+          start: "top bottom",
+          end: "bottom top",
+          scrub: true
+        }
+      }
+    );
+  }
+
+  // Footer Book-Page Curtain Reveal Effect (Desktop/Tablet >= 768px only)
+  if (footerBlock) {
+    const footerCurtainMm = gsap.matchMedia();
+    footerCurtainMm.add("(min-width: 768px)", () => {
+      const tween = gsap.fromTo(
+        footerBlock,
+        { y: () => -footerBlock.offsetHeight },
+        {
+          y: 0,
+          ease: "none",
+          scrollTrigger: {
+            trigger: footerBlock,
+            start: "top bottom",
+            end: "bottom bottom",
+            scrub: true,
+            invalidateOnRefresh: true
+          }
+        }
+      );
+
+      return () => {
+        tween.kill();
+        gsap.set(footerBlock, { clearProps: "y,transform" });
+      };
+    });
+  }
+
+  // About Page Draggable + Scroll-Scrubbed Marquee Slider
+  const aboutGalleryEl = document.getElementById("aboutGallerySwiper");
+  if (aboutGalleryEl && typeof Swiper !== "undefined") {
+    const aboutSwiper = new Swiper(aboutGalleryEl, {
+      slidesPerView: "auto",
+      spaceBetween: 24,
+      freeMode: true,
+      grabCursor: true,
+      autoplay: false
+    });
+
+    ScrollTrigger.create({
+      trigger: ".about_intro_section",
+      start: "top top",
+      end: "bottom top",
+      scrub: true,
+      onUpdate: (self) => {
+        if (!aboutSwiper.destroyed) {
+          const maxTranslate = aboutSwiper.maxTranslate();
+          aboutSwiper.setTranslate(maxTranslate * self.progress);
+        }
+      }
+    });
+  }
+
+  // About Page Journey Items Subtle Scroll Parallax
+  gsap.utils.toArray(".about_journey_item").forEach((item) => {
+    gsap.fromTo(
+      item,
+      { y: 30, opacity: 0.5 },
+      {
+        y: -15,
+        opacity: 1,
+        ease: "none",
+        scrollTrigger: {
+          trigger: item,
+          start: "top 92%",
+          end: "bottom 35%",
+          scrub: true
+        }
+      }
+    );
+  });
+
+  // Floating Scroll-To-Top Progress Button Handler
+  const floatingScrollTopBtn = document.getElementById("floatingScrollTop");
+  const scrollProgressCircle = document.getElementById("scrollProgressCircle");
+
+  if (floatingScrollTopBtn) {
+    const circumference = 2 * Math.PI * 21; // r = 21 -> ~131.95
+
+    const updateScrollTopBtn = (progressVal, scrollPos) => {
+      const scrollTop = typeof scrollPos === "number"
+        ? scrollPos
+        : (window.scrollY || document.documentElement.scrollTop || (smoother ? smoother.scrollTop() : 0));
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = typeof progressVal === "number"
+        ? Math.min(Math.max(progressVal, 0), 1)
+        : (docHeight > 0 ? Math.min(Math.max(scrollTop / docHeight, 0), 1) : 0);
+
+      if (scrollProgressCircle) {
+        scrollProgressCircle.style.strokeDashoffset = circumference * (1 - progress);
+      }
+
+      if (scrollTop > 200) {
+        floatingScrollTopBtn.classList.add("visible");
+      } else {
+        floatingScrollTopBtn.classList.remove("visible");
+      }
+    };
+
+    if (typeof ScrollTrigger !== "undefined") {
+      ScrollTrigger.create({
+        start: "top top",
+        end: "max",
+        onUpdate: (self) => {
+          updateScrollTopBtn(self.progress, self.scroll());
+        }
+      });
+    }
+
+    window.addEventListener("scroll", () => updateScrollTopBtn(), { passive: true });
+    updateScrollTopBtn();
+
+    floatingScrollTopBtn.addEventListener("click", () => {
       if (typeof smoother !== "undefined" && smoother) {
         smoother.scrollTo(0, true);
       } else {
