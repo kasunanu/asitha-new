@@ -117,11 +117,6 @@ h5 {
   font-weight: 400;
 }
 
-h6{
-  font-size: 15px;
-  margin-bottom: 5px;
-}
-
 p {
   font-size: 15px;
 }
@@ -941,7 +936,7 @@ a:hover .red_arrow_btn .button__icon-svg {
   padding-bottom: 40px;
 }
 
-.tracks_eyebrow {
+.section_eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -951,12 +946,12 @@ a:hover .red_arrow_btn .button__icon-svg {
   color: #c9cdd4;
 }
 
-.tracks_eyebrow .sparkle_icon {
+.section_eyebrow .sparkle_icon {
   color: #ff3d00;
   font-size: 14px;
 }
 
-.tracks_main_title {
+.section_main_title {
   font-size: 46px;
   font-weight: 600;
   color: #ffffff;
@@ -1688,7 +1683,7 @@ a:hover .red_arrow_btn .button__icon-svg {
    ========================================================================== */
 .contact_footer_section {
   position: relative;
-  background-color: #0c0c0f;
+  background-color: #141414;
   color: #ffffff;
   z-index: 10;
   overflow: hidden;
@@ -2537,4 +2532,343 @@ a:hover .red_arrow_btn .button__icon-svg {
   transform: translateY(-4px) scale(1.06);
   box-shadow: 0 14px 34px rgba(37, 211, 102, 0.5);
   color: #ffffff !important;
+}
+
+
+/* Book-Page Curtain Reveal Layering */
+.contact_footer_section {
+  position: relative;
+  overflow-x: clip;
+}
+
+.contact_form_wrapper {
+  position: relative;
+  z-index: 2;
+  background-color: #0c0c0f;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
+}
+
+.bottom_footer_block {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* ==========================================================================
+   Additional Pages CSS (Write all new page styles below this comment)
+   ========================================================================== */
+.about_intro_section {
+  padding: 90px 0 80px;
+}
+
+.about_gallery_swiper {
+  width: 100%;
+  overflow: hidden;
+  padding: 10px 0;
+}
+
+.about_gallery_slide {
+  width: 38vw;
+  max-width: 500px;
+  height: 520px;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-right: 24px;
+  flex-shrink: 0;
+}
+
+.about_gallery_slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.about_gallery_slide:hover img {
+  transform: scale(1.06);
+}
+
+@media only screen and (max-width: 767px) {
+  .about_intro_section {
+    padding: 60px 0 50px;
+  }
+
+  .about_gallery_slide {
+    width: 72vw;
+    height: 340px;
+  }
+}
+
+.about_stat_num {
+  font-size: 140px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  color: #ffffff;
+}
+
+.about_journey_section{
+  background-color: #141414;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.about_journey_card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  flex: 1 1 0;
+  height: 0;
+  min-height: 0;
+}
+
+.about_journey_card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media only screen and (max-width: 991px) {
+  .about_journey_card {
+    flex: none;
+    height: 360px;
+  }
+}
+
+.about_sec{
+  padding-bottom: 80px;
+}
+
+.about_journey_card_overlay {
+  position: absolute;
+  inset: 0;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.25) 55%, transparent 100%);
+}
+
+.about_journey_item {
+  padding: 32px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.about_journey_item:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.about_journey_era {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #8e94a0;
+  display: inline-block;
+}
+
+.about_award_thumb {
+  width: 140px;
+  height: 95px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.about_award_thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about_platform_card {
+  display: block;
+  padding: 26px 24px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+  transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
+
+.about_platform_card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 204, 0, 0.4);
+  background: rgba(255, 204, 0, 0.04);
+}
+
+.about_platform_icon {
+  font-size: 24px;
+  color: #ffcc00;
+}
+
+.about_platform_arrow {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.45);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.about_platform_card:hover .about_platform_arrow {
+  color: #ff3d00;
+  transform: translate(3px, -3px);
+}
+
+.about_logo_tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 110px;
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  color: #a1a6b0;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  text-decoration: none;
+  filter: grayscale(100%);
+  opacity: 0.65;
+  transition: all 0.3s ease;
+}
+
+.about_logo_tile svg {
+  width: 32px;
+  height: 32px;
+  transition: color 0.3s ease;
+}
+
+.about_logo_tile:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.tile_youtube:hover svg { color: #ff0000; }
+.tile_spotify:hover svg { color: #1db954; }
+.tile_apple:hover svg { color: #fa243c; }
+.tile_soundcloud:hover svg { color: #ff5500; }
+.tile_instagram:hover svg { color: #e4405f; }
+.tile_tiktok:hover svg { color: #00f2ea; }
+.tile_facebook:hover svg { color: #1877f2; }
+.tile_linkedin:hover svg { color: #0a66c2; }
+
+.form_glow_ambient_wrap {
+  z-index: 3 !important;
+  pointer-events: none;
+}
+
+.contact_form_wrapper > .container {
+  position: relative;
+  z-index: 4;
+}
+
+.form_gradient_glow {
+  z-index: 3 !important;
+  pointer-events: none;
+  width: 320px;
+  height: 320px;
+  filter: blur(120px);
+  opacity: 0.3 !important;
+}
+
+.about_con .form_glow_ambient_wrap {
+  z-index: 1 !important;
+}
+
+.about_con .glow_left_bottom {
+  top: auto;
+  right: auto;
+  bottom: -15%;
+  left: -3%;
+  opacity: 0.7;
+}
+
+.about_parallax_banner {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  position: relative;
+}
+
+.about_parallax_img {
+  width: 100%;
+  height: 125%;
+  object-fit: cover;
+  display: block;
+  position: relative;
+  top: -12.5%;
+  will-change: transform;
+}
+
+@media only screen and (max-width: 767px) {
+  .about_parallax_banner {
+    height: 340px;
+  }
+}
+
+/* Floating Scroll-To-Top Progress Button */
+.floating_scroll_top_btn {
+  position: fixed;
+  bottom: 90px;
+  right: 27px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(18, 18, 22, 0.9);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  z-index: 10000;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease, color 0.3s ease;
+}
+
+.floating_scroll_top_btn.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.floating_scroll_top_btn:hover {
+  color: #ffcc00;
+}
+
+.scroll_progress_ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+
+.scroll_progress_bg {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.14);
+  stroke-width: 2.5;
+}
+
+.scroll_progress_bar {
+  fill: none;
+  stroke: #ffcc00;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-dasharray: 131.95;
+  stroke-dashoffset: 131.95;
+  transition: stroke-dashoffset 0.1s linear;
 }
