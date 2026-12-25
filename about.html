@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Asitha | Asitha Senevirathne — Sri Lankan Flutist &amp; Woodwind Artist</title>
+  <meta name="description" content="Discover the musical journey of Sri Lankan flutist and woodwind artist Asitha Senevirathne.">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mediaquery.css">
+  <link rel="stylesheet" href="css/loading_styles.css">
+
+  <style>
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: #141414; }
+    ::-webkit-scrollbar-thumb { background: #6e0000; border-radius: 2px; }
+    ::-webkit-scrollbar-thumb:hover { background: #6e0000; }
+  </style>
+</head>
+
+<body>
+  <div id="custom-cursor"></div>
+  <div class="sticky_bottom_blur_line" aria-hidden="true"></div>
+
+  <!-- Floating Scroll-To-Top Progress Button -->
+  <button type="button" class="floating_scroll_top_btn cursor-scale" id="floatingScrollTop" aria-label="Back to top">
+    <svg class="scroll_progress_ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="scroll_progress_bg" cx="24" cy="24" r="21"></circle>
+      <circle class="scroll_progress_bar" id="scrollProgressCircle" cx="24" cy="24" r="21"></circle>
+    </svg>
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/94778298119" target="_blank" rel="noopener noreferrer" class="floating_whatsapp_btn cursor-scale" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Fixed Social Links -->
+  <div class="fixed_social_wrapper" id="fixedSocialWrapper">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-xl-12 col-lg-12 d-flex align-items-center pt-3">
+          <div class="social_links d-flex align-items-center justify-content-center cursor-scale" id="siteFixedSocials">
+            <p class="mb-0 text-light">Socials &nbsp; |</p>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Mobile Offcanvas Menu -->
+  <div class="offcanvas offcanvas-end full_screen_offcanvas d-lg-none" tabindex="-1" id="mobileOffcanvas" aria-labelledby="mobileOffcanvasLabel">
+    <div class="offcanvas-header">
+      <img src="images/logo.png" alt="Asitha" class="offcanvas_logo" id="mobileOffcanvasLabel">
+      <button type="button" class="offcanvas_close_btn" data-bs-dismiss="offcanvas" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between">
+      <div class="offcanvas_nav_wrap my-auto">
+        <span class="offcanvas_section_label">✦ Navigation</span>
+        <ul class="offcanvas_nav_list list-unstyled">
+          <li>
+            <a class="offcanvas_nav_link" href="index.html">
+              <span class="offcanvas_nav_index">{ 01 }</span>
+              <span class="offcanvas_nav_text">Home</span>
+            </a>
+          </li>
+          <li>
+            <a class="offcanvas_nav_link active" href="about.html">
+              <span class="offcanvas_nav_index">{ 02 }</span>
+              <span class="offcanvas_nav_text">About Asitha</span>
+            </a>
+          </li>
+          <li>
+            <a class="offcanvas_nav_link" href="index.html#played-tracks">
+              <span class="offcanvas_nav_index">{ 03 }</span>
+              <span class="offcanvas_nav_text">Tracks</span>
+            </a>
+          </li>
+          <li>
+            <a class="offcanvas_nav_link" href="index.html#updates">
+              <span class="offcanvas_nav_index">{ 04 }</span>
+              <span class="offcanvas_nav_text">News &amp; Updates</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="offcanvas_cta_wrap">
+          <a href="index.html#contact" class="offcanvas_book_btn offcanvas_cta">
+            <span>Book Performance</span>
+            <svg class="ms-2" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="12">
+              <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="offcanvas_footer w-100">
+        <div class="offcanvas_contact_grid">
+          <div>
+            <span class="offcanvas_contact_label">Direct Inquiries</span>
+            <a href="mailto:asithaflute@gmail.com" class="offcanvas_contact_link">asithaflute@gmail.com</a>
+            <a href="tel:+94778298119" class="offcanvas_contact_link">+94 77 82 98 119</a>
+          </div>
+          <div class="offcanvas_socials">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <div class="section-grain-overlay"></div>
+
+      <!-- Header / Navbar (Exact same as index.html) -->
+      <header class="hero_section" style="min-height: auto;">
+        <div class="container-fluid">
+          <div class="row">
+          <div class="col-xl-12 col-lg-12 col-12 d-flex justify-content-between align-items-center pt-3">
+            <div class="social_links_placeholder" style="width: 175px; height: 20px; visibility: hidden;" aria-hidden="true"></div>
+
+            <div class="d-flex align-items-baseline gap-lg-5 gap-3">
+              <nav class="navbar navbar-expand-lg navbar-dark header_nav cursor-scale">
+                <!-- From Uiverse.io by prakashdc - https://uiverse.io/prakashdc/selfish-crab-56 | MIT License, Copyright (c) JulanDeAlb (JulanDeAlb), prakashdc -->
+                <button class="navbar-toggler hamburger-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileOffcanvas"
+                  aria-controls="mobileOffcanvas" aria-expanded="false" aria-label="Toggle navigation">
+                  <svg viewBox="0 0 32 32" class="hamburger-svg" aria-hidden="true">
+                    <path
+                      d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22"
+                      class="hamburger-line hamburger-line-top-bottom"
+                    ></path>
+                    <path d="M7 16 27 16" class="hamburger-line"></path>
+                  </svg>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                  <ul class="navbar-nav">
+                    <li class="nav-item">
+                      <a class="nav-link" href="index.html">Home &nbsp; |</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link active" aria-current="page" href="about.html">About Asitha &nbsp; |</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="index.html#played-tracks">Tracks &nbsp; |</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="index.html#updates">News &amp; Updates</a>
+                    </li>
+                  </ul>
+                </div>
+              </nav>
+
+              <a href="index.html#contact" class="cursor-scale d-none d-lg-inline-block">
+                <button class="btn btn-underline">Book Performance</button>
+              </a>
+            </div>
+          </div>
+        </div>
+        </div>
+      </header>
+
+      <!-- About Top Section (Matching Reference Layout) -->
+      <section class="about_intro_section">
+        <div class="container-fluid px-lg-5 px-3">
+          <img src="images/logo.png" alt="Asitha" class="header_logo d-block">
+          <div class="section_eyebrow mb-3">
+            <span class="sparkle_icon">✦</span>
+            <span>About Asitha</span>
+          </div>
+
+          <div class="row align-items-end g-4 mb-5">
+            <div class="col-lg-7 col-12">
+              <h2 class="section_main_title mb-0">
+                Breathing soul into classical bansuri &amp; modern acoustic fusion
+              </h2>
+            </div>
+            <div class="col-lg-5 col-12">
+              <p class="gray_text mb-0">
+                Sri Lankan flutist and woodwind artist Asitha Senevirathne blends centuries-old Eastern classical ragas with contemporary studio recordings, orchestral film scores, and intimate live performances worldwide.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-Image Draggable & Scroll-Scrubbed Marquee Slider -->
+        <div class="about_gallery_swiper swiper cursor-scale" id="aboutGallerySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide about_gallery_slide">
+              <img src="images/wedding.jpg" alt="Asitha live wedding flute performance" loading="lazy">
+            </div>
+            <div class="swiper-slide about_gallery_slide">
+              <img src="images/engagement.jpg" alt="Engagement ceremony acoustic flute" loading="lazy">
+            </div>
+            <div class="swiper-slide about_gallery_slide">
+              <img src="images/corporate.jpg" alt="Corporate gala flute performance" loading="lazy">
+            </div>
+            <div class="swiper-slide about_gallery_slide">
+              <img src="images/opening.jpg" alt="Concert stage flute recital" loading="lazy">
+            </div>
+            <div class="swiper-slide about_gallery_slide">
+              <img src="images/services_center.jpg" alt="Studio recording session" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section class="about_stats_section py-5">
+        <div class="container-fluid px-lg-5 px-3 py-lg-4">
+          <div class="row g-5 text-center justify-content-center">
+            <div class="col-md-4 col-12">
+              <h2 class="about_stat_num">10+</h2>
+              <h5 class="text-light mt-2 mb-0 mx-auto" style="max-width: 240px;">
+                Years performing classical &amp; contemporary flute
+              </h5>
+            </div>
+            <div class="col-md-4 col-12">
+              <h2 class="about_stat_num">50+</h2>
+              <h5 class="text-light mt-2 mb-0 mx-auto" style="max-width: 240px;">
+                Studio recordings &amp; cinematic film scores
+              </h5>
+            </div>
+            <div class="col-md-4 col-12">
+              <h2 class="about_stat_num">200+</h2>
+              <h5 class="text-light mt-2 mb-0 mx-auto" style="max-width: 240px;">
+                Live weddings, galas &amp; cultural stages
+              </h5>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="clearfix"></div>
+
+      <!-- About Con Section (Matches Homepage about_con, without button, with expanded bio) -->
+      <div class="containet-fluide about_con mt-4 position-relative about_sec" id="about">
+        <div class="form_glow_ambient_wrap" aria-hidden="true">
+          <div class="form_gradient_glow glow_left_bottom"></div>
+        </div>
+        <div class="row justify-content-end position-relative" style="z-index: 4;">
+
+          <div class="col-lg-8 col-12">
+            <h4 class="color_change">
+              Rooted in the meditative discipline of Eastern classical bansuri ragas, Asitha Senevirathne has spent over a decade shaping a signature woodwind voice defined by breath control, microtonal nuance, and emotional depth.
+
+              From early classical recitals to Sri Lanka's leading recording studios, his flute arrangements have become a sought-after centerpiece in cinematic film scores, teledrama themes, contemporary Sinhala pop productions, and unplugged acoustic collaborations.
+
+              Beyond the studio, Asitha's original solo instrumental series and Mind Relaxing Sessions bring tranquil bamboo flute soundscapes to listeners worldwide. Whether elevating sacred Poruwa and Nikkah ceremonies, luxury destination weddings, or international concert stages, he seamlessly blends Indian bansuri, Western concert flute, folk woodwinds, and saxophone into unforgettable live experiences.
+            </h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="clearfix"></div>
+
+      <!-- my Journey Section -->
+      <section class="about_journey_section">
+        <div class="container-fluid px-lg-5 px-3 py-lg-4">
+          <div class="row g-5 align-items-stretch">
+            <!-- Left Column: Heading + Stretched Feature Image -->
+            <div class="col-lg-5 col-12 d-flex flex-column pe-md-5">
+              <div class="section_eyebrow">
+                <span class="sparkle_icon">✦</span>
+                <span>Journey</span>
+              </div>
+              <h2 class="section_main_title mb-3">My Journey</h2>
+              <p class="gray_text mb-4" style="max-width: 420px;">
+                From early school stages to university training, building the Asitha Flute brand, and national recognition.
+              </p>
+
+              <div class="about_journey_card">
+                <img src="images/opening.jpg" alt="Asitha Senevirathne performing live" loading="lazy">
+                <div class="about_journey_card_overlay">
+                  <span class="badge_pill mb-2">Since 2016</span>
+                  <h4 class="text-light mb-0">Sri Lankan Flutist &amp; Woodwind Artist</h4>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Timeline Rows (No arrows, with 2026 Award image) -->
+            <div class="col-lg-7 col-12">
+              <div class="about_journey_list">
+                <div class="about_journey_item">
+                  <div class="row g-3">
+                    <div class="col-sm-4 col-12">
+                      <span class="about_journey_era">School Years —<br>Early Beginnings</span>
+                    </div>
+                    <div class="col-sm-8 col-12">
+                      <h4 class="text-light mb-2">Discovering the Bamboo Flute</h4>
+                      <p class="gray_text mb-0">
+                        Took the first steps into music during school years, performing at school concerts, cultural recitals, and building a lifelong passion for Eastern melodies.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="about_journey_item">
+                  <div class="row g-3">
+                    <div class="col-sm-4 col-12">
+                      <span class="about_journey_era">University —<br>Academic Mastery</span>
+                    </div>
+                    <div class="col-sm-8 col-12">
+                      <h4 class="text-light mb-2">Classical Training &amp; Ensemble Craft</h4>
+                      <p class="gray_text mb-0">
+                        Pursued higher music studies at university, deepening mastery of North Indian classical bansuri ragas, breath control, and contemporary arrangements.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="about_journey_item">
+                  <div class="row g-3">
+                    <div class="col-sm-4 col-12">
+                      <span class="about_journey_era">Brand —<br>Asitha Flute</span>
+                    </div>
+                    <div class="col-sm-8 col-12">
+                      <h4 class="text-light mb-2">Building the Asitha Flute Identity</h4>
+                      <p class="gray_text mb-0">
+                        Established Asitha Flute as a signature woodwind brand—collaborating on Sri Lankan film scores, studio recordings, and luxury ceremonial stages worldwide.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="about_journey_item">
+                  <div class="row g-3">
+                    <div class="col-sm-4 col-12">
+                      <span class="about_journey_era">2026 —<br>Recognition</span>
+                    </div>
+                    <div class="col-sm-8 col-12">
+                      <h4 class="text-light mb-2">2026 Award Winner</h4>
+                      <p class="gray_text mb-3">
+                        Honored in 2026 for excellence in instrumental woodwind artistry, live performance craft, and contemporary acoustic fusion.
+                      </p>
+                      <div class="about_award_thumb">
+                        <img src="images/services_center.jpg" alt="2026 Award Recognition" loading="lazy">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social Media & Music Platforms Section (Logo Grid Matching Reference) -->
+      <section class="about_platforms_section py-5">
+        <div class="container-fluid px-lg-5 px-3 py-lg-5">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-4 col-12">
+              <div class="section_eyebrow mb-3">
+                <span class="sparkle_icon">✦</span>
+                <span>Connect &amp; Stream</span>
+              </div>
+              <h4 class="color_change mb-0">
+                Stream Asitha Senevirathne's original bansuri sessions, live concert films, and daily acoustic moments across every platform.
+              </h4>
+            </div>
+
+            <div class="col-lg-8 col-12">
+              <div class="row g-3 align-items-center">
+                <div class="col-6 col-sm-4 col-md-3">
+                  <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="about_logo_tile cursor-scale" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z"/><path fill="#FFFFFF" d="M9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    <span>YouTube</span>
+                  </a>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                  <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="about_logo_tile cursor-scale" aria-label="Spotify">
+                    <svg viewBox="0 0 24 24" fill="#1DB954" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+                    <span>Spotify</span>
+                  </a>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                  <a href="https://music.apple.com" target="_blank" rel="noopener noreferrer" class="about_logo_tile cursor-scale" aria-label="Apple Music">
+                    <svg viewBox="0 0 24 24" fill="#FA243C" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.05.62-2.71 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.07-.52 2.71-1.3z"/></svg>
+                    <span>Apple Music</span>
+                  </a>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                  <a href="https://soundcloud.com" target="_blank" rel="noopener noreferrer" class="about_logo_tile cursor-scale" aria-label="SoundCloud">
+                    <svg viewBox="0 0 24 24" fill="#FF5500" aria-hidden="true"><path d="M11.56 8.87V17h8.76c1.56 0 2.82-1.26 2.82-2.82 0-1.48-1.14-2.69-2.59-2.81-.29-2.42-2.35-4.3-4.85-4.3-1.63 0-3.07.8-3.96 2.03-.06-.08-.12-.16-.18-.23zM9.8 9.6v7.4h1V9.6h-1zm-1.76 1.05V17h1v-6.35h-1zm-1.76 1.25V17h1v-5.1h-1zm-1.76.85V17h1v-4.25h-1zm-1.76.75V17h1v-3.5h-1zm-1.76.85V17h1v-2.65h-1z"/></svg>
+                    <span>SoundCloud</span>
+                  </a>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="about_logo_tile cursor-scale" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FD5"/><stop offset="50%" stop-color="#FF543E"/><stop offset="100%" stop-color="#C837AB"/></linearGradient></defs><path fill="url(#igGrad)" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    <span>Instagram</span>
+                  </a>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                  <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="about_logo_tile cursor-scale" aria-label="TikTok">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25F4EE" d="M18.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/><path fill="#FE2C55" d="M20.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" opacity="0.85"/><path fill="#FFFFFF" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>
+                    <span>TikTok</span>
+                  </a>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                  <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="about_logo_tile cursor-scale" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" fill="#1877F2" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    <span>Facebook</span>
+                  </a>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="about_logo_tile cursor-scale" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    <span>LinkedIn</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <div class="clearfix"></div>
+
+      <!-- Full-Width Parallax Image Banner -->
+      <div class="about_parallax_banner">
+        <img src="images/opening.jpg" alt="Asitha Senevirathne live concert" class="about_parallax_img" loading="lazy">
+      </div>
+
+      <div class="clearfix"></div>
+
+      <section class="testimonial_section">
+        <div class="container-fluid px-lg-5 px-3">
+          <div class="tracks_header_row row align-items-end mb-5 justify-content-between testi_heading">
+            <div class="col-xl-2 col-lg-2 col-md-3 col-sm-3 mb-3 mb-md-0">
+              <div class="section_eyebrow">
+                <span class="sparkle_icon">✦</span>
+                <span>Testimonials</span>
+              </div>
+            </div>
+            <div class="col-lg-4 col-lg-5 col-md-7 col-sm-7 mb-3 mb-md-0">
+              <h2 class="testimonial_title mb-2">Clients Testimonials</h2>
+              <p class="tracks_subtitle mb-0">
+                Hear what music producers, event organizers, and directors say about collaborating with Asitha.
+              </p>
+            </div>
+            <div class="col-xl-4 col-lg-3 col-md-2 col-sm-2 mb-3 mb-md-0 d-flex justify-content-end">
+              <div class="testimonial_nav_arrows d-flex align-items-center gap-3">
+                <button type="button" class="testimonial_nav_btn testimonial_prev_btn cursor-scale" aria-label="Previous Testimonial">
+                  <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button type="button" class="testimonial_nav_btn testimonial_next_btn cursor-scale" aria-label="Next Testimonial">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Swiper Slider Container -->
+          <div class="swiper testimonialSwiper">
+            <div class="swiper-wrapper">
+
+              <!-- Slide 1 -->
+              <div class="swiper-slide">
+                <div class="testimonial_card">
+                  <div class="testimonial_card_top">
+                    <div class="client_avatar_box">
+                      <img src="images/client1.jpg" alt="Jane Cooper" class="client_avatar_img">
+                    </div>
+                    <div class="client_badge">
+                      <img src="images/logo.png" alt="" class="w-100">
+                    </div>
+                  </div>
+                  <h5 class="testimonial_quote">
+                    "Asitha's bansuri performance during our sunset wedding ceremony was pure magic. Every guest was moved to tears by the soulful atmosphere he created."
+                  </h5>
+                  <div class="testimonial_card_footer">
+                    <div class="footer_divider"></div>
+                    <div class="client_info">
+                      <h4 class="client_name">Dilani &amp; Shanaka</h4>
+                      <p class="client_role">Wedding Clients (Colombo)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="swiper-slide">
+                <div class="testimonial_card">
+                  <div class="testimonial_card_top">
+                    <div class="client_avatar_box">
+                      <img src="images/client3.jpg" alt="Carol Trueman" class="client_avatar_img">
+                    </div>
+                    <div class="client_badge">
+                      <img src="images/logo.png" alt="" class="w-100">
+                    </div>
+                  </div>
+                  <h5 class="testimonial_quote">
+                    "Working with Asitha in the studio is effortless. His pitch precision, emotive phrasing, and ability to improvise on raga scales elevated our entire album track."
+                  </h5>
+                  <div class="testimonial_card_footer">
+                    <div class="footer_divider"></div>
+                    <div class="client_info">
+                      <h4 class="client_name">Tharindu Damsara</h4>
+                      <p class="client_role">Music Director &amp; Composer</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="swiper-slide">
+                <div class="testimonial_card">
+                  <div class="testimonial_card_top">
+                    <div class="client_avatar_box">
+                      <img src="images/client4.jpg" alt="Carol Buyers" class="client_avatar_img">
+                    </div>
+                    <div class="client_badge">
+                      <img src="images/logo.png" alt="" class="w-100">
+                    </div>
+                  </div>
+                  <h5 class="testimonial_quote">
+                    "We booked Asitha for our corporate annual gala at Shangri-La. His acoustic fusion set set a sophisticated, world-class tone that our international delegates loved."
+                  </h5>
+                  <div class="testimonial_card_footer">
+                    <div class="footer_divider"></div>
+                    <div class="client_info">
+                      <h4 class="client_name">Nadeesha Perera</h4>
+                      <p class="client_role">Lead Corporate Event Organizer</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="swiper-slide">
+                <div class="testimonial_card">
+                  <div class="testimonial_card_top">
+                    <div class="client_avatar_box">
+                      <img src="images/client2.jpg" alt="Savannah Nguyen" class="client_avatar_img">
+                    </div>
+                    <div class="client_badge">
+                      <img src="images/logo.png" alt="" class="w-100">
+                    </div>
+                  </div>
+                  <h5 class="testimonial_quote">
+                    "The live flute performance was breathtaking! The acoustic richness and emotional depth elevated our entire event."
+                  </h5>
+                  <div class="testimonial_card_footer">
+                    <div class="footer_divider"></div>
+                    <div class="client_info">
+                      <h4 class="client_name">Savannah Nguyen</h4>
+                      <p class="client_role">Head of Concert Events</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 5 -->
+              <div class="swiper-slide">
+                <div class="testimonial_card">
+                  <div class="testimonial_card_top">
+                    <div class="client_avatar_box">
+                      <img src="images/client1.jpg" alt="Marcus Vance" class="client_avatar_img">
+                    </div>
+                    <div class="client_badge">
+                      <img src="images/logo.png" alt="" class="w-100">
+                    </div>
+                  </div>
+                  <h5 class="testimonial_quote">
+                    "Flawless execution, professional communication, and unparalleled talent. Highly recommended for any world-class acoustic recording or live project."
+                  </h5>
+                  <div class="testimonial_card_footer">
+                    <div class="footer_divider"></div>
+                    <div class="client_info">
+                      <h4 class="client_name">Marcus Vance</h4>
+                      <p class="client_role">International Audio Producer</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Swiper Pagination -->
+            <div class="swiper-pagination testimonial-pagination mt-4"></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="clearfix"></div>
+
+      <!-- Footer (Exact same as index.html) -->
+      <section class="contact_footer_section">
+        <footer class="bottom_footer_block">
+          <div class="footer_cursor_jelly" aria-hidden="true"></div>
+          <div class="container-fluid px-lg-5 px-3">
+            <div class="row g-4 align-items-start">
+              <div class="col-lg-3 col-md-4 col-sm-6 mb-4 mb-md-0">
+                <div class="footer_info_group">
+                  <p class="footer_info_line">Colombo, Sri Lanka</p>
+                  <p class="footer_info_line">
+                    <a href="mailto:asithaflute@gmail.com" class="footer_info_link cursor-scale">asithaflute@gmail.com</a>
+                  </p>
+                  <p class="footer_info_line mb-0">
+                    <a href="tel:+94778298119" class="footer_info_link cursor-scale">+94 77 82 98 119</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-lg-3 col-md-3 col-sm-6 mb-4 mb-md-0">
+                <ul class="footer_simple_nav">
+                  <li><a href="index.html" class="cursor-scale">Home</a></li>
+                  <li><a href="about.html" class="cursor-scale">About Asitha</a></li>
+                  <li><a href="index.html#played-tracks" class="cursor-scale">Music &amp; Tracks</a></li>
+                  <li><a href="index.html#updates" class="cursor-scale">News &amp; Updates</a></li>
+                  <li><a href="index.html#contact" class="cursor-scale">Contact &amp; Bookings</a></li>
+                </ul>
+              </div>
+
+              <div class="col-lg-6 col-md-5 text-lg-end text-start mt-3 mt-md-0">
+                <div class="footer_statement_wrap ms-lg-auto">
+                  <img class="footer-logo" src="images/logo.png" alt="Asitha">
+                  <h3>Breathing soul &amp; harmony<br>into timeless melodies</h3>
+                  <p class="footer_statement_desc ms-lg-auto">
+                    A captivating musical journey blending classical flutes, contemporary fusion, and ambient acoustic soundscapes for celebrations, concerts, and recordings worldwide.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer_bottom_row d-flex flex-wrap justify-content-between align-items-center">
+              <div class="footer_social_circles d-flex gap-2">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+              </div>
+              <div class="footer_right_tools d-flex align-items-center gap-4">
+                <p class="footer_copyright mb-0">&copy; 2026 Asitha Senevirathne. All Rights Reserved.</p>
+              </div>
+            </div>
+          </div>
+        </footer>
+      </section>
+    </div>
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/gsap.min.js"></script>
+  <script src="js/ScrollTrigger.min.js"></script>
+  <script src="js/ScrollSmoother.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/TextPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/gsap.js"></script>
+  <script src="js/aos.js"></script>
+</body>
+
+</html>

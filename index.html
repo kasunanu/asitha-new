@@ -78,6 +78,15 @@
   <!-- Sticky Bottom Screen Blur Gradient Line -->
   <div class="sticky_bottom_blur_line" aria-hidden="true"></div>
 
+  <!-- Floating Scroll-To-Top Progress Button -->
+  <button type="button" class="floating_scroll_top_btn cursor-scale" id="floatingScrollTop" aria-label="Back to top">
+    <svg class="scroll_progress_ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="scroll_progress_bg" cx="24" cy="24" r="21"></circle>
+      <circle class="scroll_progress_bar" id="scrollProgressCircle" cx="24" cy="24" r="21"></circle>
+    </svg>
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
   <!-- Floating WhatsApp Button -->
   <a href="https://wa.me/94778298119" target="_blank" rel="noopener noreferrer" class="floating_whatsapp_btn cursor-scale" aria-label="Chat on WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
@@ -612,13 +621,13 @@
           <!-- Header Area matching screenshot -->
           <div class="tracks_header_row row align-items-end mb-2 mb-lg-5 justify-content-center">
             <div class="col-lg-2 col-md-3 mb-3 mb-md-0">
-              <div class="tracks_eyebrow">
+              <div class="section_eyebrow">
                 <span class="sparkle_icon">✦</span>
                 <span>Played tracks</span>
               </div>
             </div>
             <div class="col-lg-7 col-md-6 mb-3 mb-md-0">
-              <h2 class="tracks_main_title mb-2">Featured Tracks &amp; Discography</h2>
+              <h2 class="section_main_title mb-2">Featured Tracks &amp; Discography</h2>
               <p class="tracks_subtitle mb-0">
                 A curated selection of studio recordings, live collaborations, and acoustic flute instrumentals performed and arranged by Asitha.
               </p>
@@ -814,7 +823,7 @@
           <div class="col-md-6 clusterBurrowing">
               <div class="animate_text paralax_eff mt-0 desc_mb">
 
-                <div class="tracks_eyebrow">
+                <div class="section_eyebrow">
                   <span class="sparkle_icon">✦</span>
                   <span>Artistic Philosophy</span>
                 </div>
@@ -930,7 +939,7 @@
         <div class="container-fluid px-lg-5 px-3">
           <div class="tracks_header_row row align-items-end mb-5 justify-content-between testi_heading">
             <div class="col-xl-2 col-lg-2 col-md-3 col-sm-3 mb-3 mb-md-0">
-              <div class="tracks_eyebrow">
+              <div class="section_eyebrow">
                 <span class="sparkle_icon">✦</span>
                 <span>Testimonials</span>
               </div>
@@ -1094,7 +1103,7 @@
         <div class="container-fluid px-lg-5 px-3">
           <div class="tracks_header_row row align-items-end mb-5 justify-content-between">
             <div class="col-lg-3 col-md-4 mb-3 mb-md-0">
-              <div class="tracks_eyebrow">
+              <div class="section_eyebrow">
                 <span class="sparkle_icon">✦</span>
                 <span>News & Updates</span>
               </div>
@@ -1442,9 +1451,7 @@
               <!-- Copyright & Back to Top Button -->
               <div class="footer_right_tools d-flex align-items-center gap-4 ms-auto mt-3 mt-sm-0">
                 <p class="footer_copyright_modern mb-0">© 2026 Asitha Senevirathne. All Rights Reserved.</p>
-                <button type="button" class="footer_back_to_top cursor-scale" id="footerBackToTop" aria-label="Back to top">
-                  <i class="fa-solid fa-chevron-up"></i>
-                </button>
+                
               </div>
 
             </div>
