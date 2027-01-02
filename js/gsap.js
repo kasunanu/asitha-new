@@ -966,6 +966,82 @@ cursorInvertElements.forEach(el => {
     });
   }
 
+  // Services Page Interactive List Hover / Click Image Switcher
+  const serviceListRows = document.querySelectorAll(".service_list_row");
+  const servicePreviewImg = document.getElementById("servicePreviewImg");
+
+  if (serviceListRows.length > 0 && servicePreviewImg) {
+    const activateServiceRow = (row) => {
+      serviceListRows.forEach((r) => r.classList.remove("active"));
+      row.classList.add("active");
+      const newSrc = row.getAttribute("data-img");
+      if (newSrc && servicePreviewImg.getAttribute("src") !== newSrc) {
+        servicePreviewImg.setAttribute("src", newSrc);
+        gsap.fromTo(
+          servicePreviewImg,
+          { y: 22, opacity: 0.35, scale: 1.05 },
+          { y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "power3.out", overwrite: "auto" }
+        );
+      }
+    };
+
+    serviceListRows.forEach((row) => {
+      row.addEventListener("mouseenter", () => {
+        if (window.innerWidth > 991) activateServiceRow(row);
+      });
+      row.addEventListener("mouseleave", () => {
+        if (window.innerWidth > 991) row.classList.remove("active");
+      });
+      row.addEventListener("click", (e) => {
+        if (e.target.closest("a")) return;
+        if (window.innerWidth <= 991) {
+          const isAlreadyActive = row.classList.contains("active");
+          serviceListRows.forEach((r) => r.classList.remove("active"));
+          if (!isAlreadyActive) row.classList.add("active");
+        } else {
+          activateServiceRow(row);
+        }
+      });
+    });
+
+    // Pin Left Preview Column on Desktop (works with ScrollSmoother)
+    const stickyCol = document.querySelector(".service_sticky_col");
+    const interactiveList = document.querySelector(".services_interactive_list");
+    if (stickyCol && interactiveList) {
+      const servicePinMm = gsap.matchMedia();
+      servicePinMm.add("(min-width: 992px)", () => {
+        const st = ScrollTrigger.create({
+          trigger: interactiveList,
+          start: "top 30px",
+          end: () => `+=${Math.max(0, interactiveList.offsetHeight - stickyCol.offsetHeight)}`,
+          pin: stickyCol,
+          pinSpacing: false,
+          invalidateOnRefresh: true
+        });
+        return () => st.kill();
+      });
+    }
+  }
+
+  // Services Page Full-Width B&W Banner Inner Image Parallax
+  const servicesBwImg = document.querySelector(".services_bw_img");
+  if (servicesBwImg) {
+    gsap.fromTo(
+      servicesBwImg,
+      { yPercent: -12 },
+      {
+        yPercent: 12,
+        ease: "none",
+        scrollTrigger: {
+          trigger: ".services_bw_banner",
+          start: "top bottom",
+          end: "bottom top",
+          scrub: true
+        }
+      }
+    );
+  }
+
   // About Page Full-Width Banner Inner Image Parallax
   const aboutParallaxImg = document.querySelector(".about_parallax_img");
   if (aboutParallaxImg) {
@@ -1055,6 +1131,188 @@ cursorInvertElements.forEach(el => {
       }
     );
   });
+
+  // Tracks Page Album Switcher & Built-in Audio Player
+  const albumTracksList = document.getElementById("albumTracksList");
+  const albumTabs = document.querySelectorAll(".album_tab_btn");
+  const audioEl = document.getElementById("siteAudioPlayer");
+
+  if (albumTracksList && albumTabs.length > 0 && audioEl) {
+    const albumsData = {
+      "mind-relaxing": {
+        label: "Mind Relaxing Sessions",
+        cover: "images/mandodari.jpg",
+        tracks: [
+          { num: "{ 01 }", title: "Mandodari (මන්දෝදරී)", meta: "BAMBOO BANSURI", src: "" },
+          { num: "{ 02 }", title: "Niwenna (නිවෙන්න)", meta: "AMBIENT FLUTE", src: "" },
+          { num: "{ 03 }", title: "Twilight Reverie", meta: "SOLO INSTRUMENTAL", src: "" },
+          { num: "{ 04 }", title: "Monsoon Breeze", meta: "ACOUSTIC SESSION", src: "" },
+          { num: "{ 05 }", title: "Sacred Stillness", meta: "MEDITATIVE RAGA", src: "" }
+        ]
+      },
+      "green-session": {
+        label: "Green Session",
+        cover: "images/niwenna.jpg",
+        tracks: [
+          { num: "{ 01 }", title: "Nuba (නුඹ)", meta: "ACOUSTIC FUSION", src: "" },
+          { num: "{ 02 }", title: "Ehema Dewal (එහෙම දේවල්)", meta: "CONCERT FLUTE", src: "" },
+          { num: "{ 03 }", title: "Ceylon Echoes", meta: "FOLK WOODWINDS", src: "" },
+          { num: "{ 04 }", title: "Emerald Valley", meta: "LIVE UNPLUGGED", src: "" },
+          { num: "{ 05 }", title: "Dawn Over Kandy", meta: "BANSURI & PERCUSSION", src: "" }
+        ]
+      },
+      "classical-ragas": {
+        label: "Classical Ragas",
+        cover: "images/ceylon.jpg",
+        tracks: [
+          { num: "{ 01 }", title: "Raag Desh Reimagined", meta: "CLASSICAL RAGA", src: "" },
+          { num: "{ 02 }", title: "Raag Yaman Alap", meta: "EVENING RAGA", src: "" },
+          { num: "{ 03 }", title: "Raag Bhairavi", meta: "MORNING RAGA", src: "" },
+          { num: "{ 04 }", title: "Raag Yaman Kalyan", meta: "CONCERT RECITAL", src: "" },
+          { num: "{ 05 }", title: "Kankariya Motif", meta: "TRADITIONAL FUSION", src: "" }
+        ]
+      }
+    };
+
+    const playerCover = document.getElementById("playerCoverImg");
+    const playerAlbumLabel = document.getElementById("playerAlbumLabel");
+    const playerTrackTitle = document.getElementById("playerTrackTitle");
+    const playerPlayBtn = document.getElementById("playerPlayBtn");
+    const playerPrevBtn = document.getElementById("playerPrevBtn");
+    const playerNextBtn = document.getElementById("playerNextBtn");
+    const playerSeekBar = document.getElementById("playerSeekBar");
+    const playerCurrentTime = document.getElementById("playerCurrentTime");
+    const playerDuration = document.getElementById("playerDuration");
+
+    let currentAlbumKey = "mind-relaxing";
+    let currentTrackIdx = 0;
+
+    const formatTime = (sec) => {
+      if (!isFinite(sec)) return "0:00";
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${m}:${s < 10 ? "0" : ""}${s}`;
+    };
+
+    const selectTrack = (idx, autoPlay = false) => {
+      const album = albumsData[currentAlbumKey];
+      if (!album || !album.tracks[idx]) return;
+      currentTrackIdx = idx;
+      const track = album.tracks[idx];
+
+      if (playerCover) playerCover.src = album.cover;
+      if (playerAlbumLabel) playerAlbumLabel.textContent = album.label;
+      if (playerTrackTitle) playerTrackTitle.textContent = track.title;
+
+      albumTracksList.querySelectorAll(".track_grid_card").forEach((el, i) => {
+        el.classList.toggle("active", i === idx);
+        const btn = el.querySelector(".track_grid_play_btn i");
+        if (btn) btn.className = i === idx && autoPlay ? "fa-solid fa-pause" : "fa-solid fa-play";
+      });
+
+      if (track.src) {
+        audioEl.src = track.src;
+        if (autoPlay) audioEl.play().catch(() => {});
+      } else {
+        audioEl.removeAttribute("src");
+        audioEl.load();
+        if (playerPlayBtn) playerPlayBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+      }
+    };
+
+    const renderAlbum = (key) => {
+      currentAlbumKey = key;
+      const album = albumsData[key];
+      if (!album) return;
+
+      albumTracksList.innerHTML = album.tracks.map((t, i) => `
+        <div class="col-lg-6 col-12">
+          <div class="track_grid_card cursor-scale${i === 0 ? " active" : ""}" data-track-idx="${i}">
+            <div class="d-flex align-items-center gap-3 min-w-0">
+              <div class="track_grid_cover">
+                <img src="${album.cover}" alt="${t.title}" loading="lazy">
+                <button type="button" class="track_grid_play_btn" aria-label="Play track"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <div class="min-w-0">
+                <h5 class="text-light mb-1 text-truncate">${t.title}</h5>
+                <span class="badge_pill mb-2">${t.meta}</span>
+                <p class="gray_text mb-0" style="font-size: 12px;">${album.label}</p>
+              </div>
+            </div>
+            <a href="https://www.youtube.com/results?search_query=Asitha+Senevirathne" target="_blank" rel="noopener noreferrer" class="track_grid_arrow" aria-label="Open on YouTube">
+              <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="11"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path></svg>
+            </a>
+          </div>
+        </div>
+      `).join("");
+
+      albumTracksList.querySelectorAll(".track_grid_card").forEach((el) => {
+        el.addEventListener("click", (e) => {
+          if (e.target.closest("a")) return;
+          const idx = parseInt(el.getAttribute("data-track-idx"), 10);
+          selectTrack(idx, true);
+        });
+      });
+
+      selectTrack(0, false);
+    };
+
+    albumTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        albumTabs.forEach((t) => t.classList.remove("active"));
+        tab.classList.add("active");
+        renderAlbum(tab.getAttribute("data-album"));
+      });
+    });
+
+    if (playerPlayBtn) {
+      playerPlayBtn.addEventListener("click", () => {
+        if (!audioEl.src) return;
+        if (audioEl.paused) {
+          audioEl.play().catch(() => {});
+        } else {
+          audioEl.pause();
+        }
+      });
+    }
+
+    if (playerPrevBtn) {
+      playerPrevBtn.addEventListener("click", () => {
+        const len = albumsData[currentAlbumKey].tracks.length;
+        selectTrack((currentTrackIdx - 1 + len) % len, true);
+      });
+    }
+
+    if (playerNextBtn) {
+      playerNextBtn.addEventListener("click", () => {
+        const len = albumsData[currentAlbumKey].tracks.length;
+        selectTrack((currentTrackIdx + 1) % len, true);
+      });
+    }
+
+    audioEl.addEventListener("play", () => {
+      if (playerPlayBtn) playerPlayBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+    });
+    audioEl.addEventListener("pause", () => {
+      if (playerPlayBtn) playerPlayBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+    });
+    audioEl.addEventListener("timeupdate", () => {
+      if (audioEl.duration && playerSeekBar) {
+        playerSeekBar.value = (audioEl.currentTime / audioEl.duration) * 100;
+      }
+      if (playerCurrentTime) playerCurrentTime.textContent = formatTime(audioEl.currentTime);
+      if (playerDuration) playerDuration.textContent = formatTime(audioEl.duration);
+    });
+    if (playerSeekBar) {
+      playerSeekBar.addEventListener("input", () => {
+        if (audioEl.duration) {
+          audioEl.currentTime = (playerSeekBar.value / 100) * audioEl.duration;
+        }
+      });
+    }
+
+    renderAlbum("mind-relaxing");
+  }
 
   // Floating Scroll-To-Top Progress Button Handler
   const floatingScrollTopBtn = document.getElementById("floatingScrollTop");
