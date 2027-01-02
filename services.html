@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Asitha Senevirathne — Sri Lankan Flutist &amp; Woodwind Artist</title>
+  <meta name="description" content="Explore live flute performances, wedding ceremonies, corporate galas, and studio recording services by Asitha Senevirathne.">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mediaquery.css">
+  <link rel="stylesheet" href="css/loading_styles.css">
+
+  <style>
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: #141414; }
+    ::-webkit-scrollbar-thumb { background: #6e0000; border-radius: 2px; }
+    ::-webkit-scrollbar-thumb:hover { background: #6e0000; }
+  </style>
+</head>
+
+<body>
+  <div id="custom-cursor"></div>
+  <div class="sticky_bottom_blur_line" aria-hidden="true"></div>
+
+  <!-- Floating Scroll-To-Top Progress Button -->
+  <button type="button" class="floating_scroll_top_btn cursor-scale" id="floatingScrollTop" aria-label="Back to top">
+    <svg class="scroll_progress_ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="scroll_progress_bg" cx="24" cy="24" r="21"></circle>
+      <circle class="scroll_progress_bar" id="scrollProgressCircle" cx="24" cy="24" r="21"></circle>
+    </svg>
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/94778298119" target="_blank" rel="noopener noreferrer" class="floating_whatsapp_btn cursor-scale" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Fixed Social Links -->
+  <div class="fixed_social_wrapper" id="fixedSocialWrapper">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-xl-12 col-lg-12 d-flex align-items-center pt-3">
+          <div class="social_links d-flex align-items-center justify-content-center cursor-scale" id="siteFixedSocials">
+            <p class="mb-0 text-light">Socials &nbsp; |</p>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Mobile Offcanvas Menu -->
+  <div class="offcanvas offcanvas-end full_screen_offcanvas d-lg-none" tabindex="-1" id="mobileOffcanvas" aria-labelledby="mobileOffcanvasLabel">
+    <div class="offcanvas-header">
+      <img src="images/logo.png" alt="Asitha" class="offcanvas_logo" id="mobileOffcanvasLabel">
+      <button type="button" class="offcanvas_close_btn" data-bs-dismiss="offcanvas" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between">
+      <div class="offcanvas_nav_wrap my-auto">
+        <span class="offcanvas_section_label">✦ Navigation</span>
+        <ul class="offcanvas_nav_list list-unstyled">
+          <li>
+            <a class="offcanvas_nav_link" href="index.html">
+              <span class="offcanvas_nav_index">{ 01 }</span>
+              <span class="offcanvas_nav_text">Home</span>
+            </a>
+          </li>
+          <li>
+            <a class="offcanvas_nav_link" href="about.html">
+              <span class="offcanvas_nav_index">{ 02 }</span>
+              <span class="offcanvas_nav_text">About Asitha</span>
+            </a>
+          </li>
+          <li>
+            <a class="offcanvas_nav_link" href="index.html#played-tracks">
+              <span class="offcanvas_nav_index">{ 03 }</span>
+              <span class="offcanvas_nav_text">Tracks</span>
+            </a>
+          </li>
+          <li>
+            <a class="offcanvas_nav_link" href="index.html#updates">
+              <span class="offcanvas_nav_index">{ 04 }</span>
+              <span class="offcanvas_nav_text">News &amp; Updates</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="offcanvas_cta_wrap">
+          <a href="index.html#contact" class="offcanvas_book_btn offcanvas_cta">
+            <span>Book Performance</span>
+            <svg class="ms-2" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="12">
+              <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="offcanvas_footer w-100">
+        <div class="offcanvas_contact_grid">
+          <div>
+            <span class="offcanvas_contact_label">Direct Inquiries</span>
+            <a href="mailto:asithaflute@gmail.com" class="offcanvas_contact_link">asithaflute@gmail.com</a>
+            <a href="tel:+94778298119" class="offcanvas_contact_link">+94 77 82 98 119</a>
+          </div>
+          <div class="offcanvas_socials">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="offcanvas_social_icon" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <div class="section-grain-overlay"></div>
+
+      <!-- Header / Navbar -->
+      <header class="hero_section" style="min-height: auto;">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-xl-12 col-lg-12 col-12 d-flex justify-content-between align-items-center pt-3">
+              <div class="social_links_placeholder" style="width: 175px; height: 20px; visibility: hidden;" aria-hidden="true"></div>
+
+              <div class="d-flex align-items-center gap-lg-4 gap-3">
+                <nav class="navbar navbar-expand-lg navbar-dark header_nav cursor-scale">
+                  <button class="navbar-toggler hamburger-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileOffcanvas"
+                    aria-controls="mobileOffcanvas" aria-expanded="false" aria-label="Toggle navigation">
+                    <svg viewBox="0 0 32 32" class="hamburger-svg" aria-hidden="true">
+                      <path
+                        d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22"
+                        class="hamburger-line hamburger-line-top-bottom"
+                      ></path>
+                      <path d="M7 16 27 16" class="hamburger-line"></path>
+                    </svg>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home &nbsp; |</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Asitha &nbsp; |</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="index.html#played-tracks">Tracks &nbsp; |</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="index.html#updates">News &amp; Updates</a>
+                      </li>
+                    </ul>
+                  </div>
+                </nav>
+
+                <a href="index.html#contact" class="cursor-scale d-none d-lg-inline-block">
+                  <button type="button" class="btn red_arrow_btn header_book_btn">Book Performance
+                    <svg class="ms-2 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10">
+                      <path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path>
+                    </svg>
+                  </button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Services Page Top Intro-->
+      <section class="about_intro_section pb-5">
+        <div class="container-fluid px-lg-5 px-3">
+          <img src="images/logo.png" alt="Asitha" class="header_logo d-block">
+          <div class="section_eyebrow mb-3">
+            <span class="sparkle_icon">✦</span>
+            <span>Musical Services</span>
+          </div>
+          <div class="row align-items-end g-4">
+            <div class="col-lg-8 col-12">
+              <h2 class="section_main_title mb-0">
+                Bespoke flute performances &amp; studio productions
+              </h2>
+            </div>
+            <div class="col-lg-4 col-12 text-lg-end">
+              <p class="mb-1 fs-5">
+                <a href="mailto:asithaflute@gmail.com" class="footer_info_link cursor-scale text-light">asithaflute@gmail.com</a>
+              </p>
+              <p class="mb-0 fs-5">
+                <a href="tel:+94778298119" class="footer_info_link cursor-scale gray_text">+94 77 82 98 119</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full-Width B&W Image (Color on Hover) -->
+      <div class="services_bw_banner cursor-scale">
+        <img src="images/wedding.jpg" alt="Asitha Senevirathne live flute performance" class="services_bw_img" loading="lazy">
+      </div>
+
+      <div class="clearfix"></div>
+
+      <!-- Interactive Services List Section -->
+      <section class="services_list_section">
+        <div class="container-fluid px-lg-5 px-3 py-lg-5">
+          <div class="d-flex justify-content-between align-items-end mb-5 flex-wrap gap-3">
+              <div class="clusterBurrowing">
+                <div class="animate_text paralax_eff mb-0">
+                  <h2>Musical Services</h2>
+                  <p class="gray_text mb-0">Tailored instrumental flute performances, studio recordings, and bespoke soundscapes for discerning occasions.</p>
+                </div>
+              </div>
+          </div>
+
+          <div class="row g-5 align-items-start">
+            <!-- Left Preview Image + Stat (Sticky on Desktop, Hidden on Mobile) -->
+            <div class="col-lg-4 d-none d-lg-block service_sticky_col">
+              <div class="service_preview_box mb-3">
+                <img src="images/wedding.jpg" alt="Service preview" id="servicePreviewImg" loading="lazy">
+              </div>
+              <div class="about_stat_num" style="font-size: 38px;">200+</div>
+              <p class="gray_text mb-0">Live performances &amp; sessions</p>
+            </div>
+
+            <!-- Right Interactive Service Rows -->
+            <div class="col-lg-8 col-12">
+              <div class="services_interactive_list">
+                <div class="service_list_row cursor-scale" data-img="images/wedding.jpg">
+                  <div class="service_row_left">
+                    <span class="service_row_num">[01]</span>
+                    <div class="service_row_body">
+                      <h3 class="service_row_title mb-0">Indoor &amp; Outdoor Weddings</h3>
+                      <div class="service_row_desc_wrap">
+                        <div class="service_row_desc_inner">
+                          <div class="service_mobile_img d-lg-none"><img src="images/wedding.jpg" alt="Weddings" loading="lazy"></div>
+                          <p class="gray_text mb-2">Soulful live flute melodies tailored for Poruwa ceremonies, garden vows, and grand wedding receptions.</p>
+                          <a href="service-weddings.html"><button type="button" class="btn btn-underline red_arrow_btn cursor-scale">Read More <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path></svg></button></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service_row_thumb d-none d-lg-block"><img src="images/wedding.jpg" alt="Weddings" loading="lazy"></div>
+                </div>
+
+                <div class="service_list_row cursor-scale" data-img="images/engagement.jpg">
+                  <div class="service_row_left">
+                    <span class="service_row_num">[02]</span>
+                    <div class="service_row_body">
+                      <h3 class="service_row_title mb-0">Engagements Ceremony</h3>
+                      <div class="service_row_desc_wrap">
+                        <div class="service_row_desc_inner">
+                          <div class="service_mobile_img d-lg-none"><img src="images/engagement.jpg" alt="Engagements" loading="lazy"></div>
+                          <p class="gray_text mb-2">Intimate acoustic flute arrangements setting a warm, romantic atmosphere for your engagement celebration.</p>
+                          <a href="index.html#contact"><button type="button" class="btn btn-underline red_arrow_btn cursor-scale">Read More <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path></svg></button></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service_row_thumb d-none d-lg-block"><img src="images/engagement.jpg" alt="Engagements" loading="lazy"></div>
+                </div>
+
+                <div class="service_list_row cursor-scale" data-img="images/engagement.jpg">
+                  <div class="service_row_left">
+                    <span class="service_row_num">[03]</span>
+                    <div class="service_row_body">
+                      <h3 class="service_row_title mb-0">Nikkah Ceremony</h3>
+                      <div class="service_row_desc_wrap">
+                        <div class="service_row_desc_inner">
+                          <div class="service_mobile_img d-lg-none"><img src="images/engagement.jpg" alt="Nikkah Ceremony" loading="lazy"></div>
+                          <p class="gray_text mb-2">Serene, respectful bamboo flute melodies crafted to elevate sacred Nikkah gatherings and family receptions.</p>
+                          <a href="index.html#contact"><button type="button" class="btn btn-underline red_arrow_btn cursor-scale">Read More <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path></svg></button></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service_row_thumb d-none d-lg-block"><img src="images/engagement.jpg" alt="Nikkah Ceremony" loading="lazy"></div>
+                </div>
+
+                <div class="service_list_row cursor-scale" data-img="images/opening.jpg">
+                  <div class="service_row_left">
+                    <span class="service_row_num">[04]</span>
+                    <div class="service_row_body">
+                      <h3 class="service_row_title mb-0">Opening Ceremony</h3>
+                      <div class="service_row_desc_wrap">
+                        <div class="service_row_desc_inner">
+                          <div class="service_mobile_img d-lg-none"><img src="images/opening.jpg" alt="Opening Ceremony" loading="lazy"></div>
+                          <p class="gray_text mb-2">Auspicious traditional and contemporary flute fanfares for grand launches, inaugurations, and cultural openings.</p>
+                          <a href="index.html#contact"><button type="button" class="btn btn-underline red_arrow_btn cursor-scale">Read More <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path></svg></button></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service_row_thumb d-none d-lg-block"><img src="images/opening.jpg" alt="Opening Ceremony" loading="lazy"></div>
+                </div>
+
+                <div class="service_list_row cursor-scale" data-img="images/corporate.jpg">
+                  <div class="service_row_left">
+                    <span class="service_row_num">[05]</span>
+                    <div class="service_row_body">
+                      <h3 class="service_row_title mb-0">Corporate Events &amp; Galas</h3>
+                      <div class="service_row_desc_wrap">
+                        <div class="service_row_desc_inner">
+                          <div class="service_mobile_img d-lg-none"><img src="images/corporate.jpg" alt="Corporate Events" loading="lazy"></div>
+                          <p class="gray_text mb-2">Sophisticated live flute sets and ambient soundscapes for executive dinners, summits, and award nights.</p>
+                          <a href="index.html#contact"><button type="button" class="btn btn-underline red_arrow_btn cursor-scale">Read More <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path></svg></button></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service_row_thumb d-none d-lg-block"><img src="images/corporate.jpg" alt="Corporate Events" loading="lazy"></div>
+                </div>
+
+                <div class="service_list_row cursor-scale" data-img="images/services_center.jpg">
+                  <div class="service_row_left">
+                    <span class="service_row_num">[06]</span>
+                    <div class="service_row_body">
+                      <h3 class="service_row_title mb-0">Live Concert &amp; Fusion</h3>
+                      <div class="service_row_desc_wrap">
+                        <div class="service_row_desc_inner">
+                          <div class="service_mobile_img d-lg-none"><img src="images/services_center.jpg" alt="Live Concert" loading="lazy"></div>
+                          <p class="gray_text mb-2">High-energy Eastern-Western fusion performances, festival headlining sets, and full-band concert collaborations.</p>
+                          <a href="index.html#contact"><button type="button" class="btn btn-underline red_arrow_btn cursor-scale">Read More <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path></svg></button></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service_row_thumb d-none d-lg-block"><img src="images/services_center.jpg" alt="Live Concert" loading="lazy"></div>
+                </div>
+
+                <div class="service_list_row cursor-scale" data-img="images/wedding.jpg">
+                  <div class="service_row_left">
+                    <span class="service_row_num">[07]</span>
+                    <div class="service_row_body">
+                      <h3 class="service_row_title mb-0">Private Events &amp; Dinners</h3>
+                      <div class="service_row_desc_wrap">
+                        <div class="service_row_desc_inner">
+                          <div class="service_mobile_img d-lg-none"><img src="images/wedding.jpg" alt="Private Events" loading="lazy"></div>
+                          <p class="gray_text mb-2">Bespoke acoustic flute recitals for milestone birthdays, villa soirées, and exclusive private gatherings.</p>
+                          <a href="index.html#contact"><button type="button" class="btn btn-underline red_arrow_btn cursor-scale">Read More <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path></svg></button></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service_row_thumb d-none d-lg-block"><img src="images/wedding.jpg" alt="Private Events" loading="lazy"></div>
+                </div>
+
+                <div class="service_list_row cursor-scale" data-img="images/services_center.jpg">
+                  <div class="service_row_left">
+                    <span class="service_row_num">[08]</span>
+                    <div class="service_row_body">
+                      <h3 class="service_row_title mb-0">Studio &amp; Film Score Recording</h3>
+                      <div class="service_row_desc_wrap">
+                        <div class="service_row_desc_inner">
+                          <div class="service_mobile_img d-lg-none"><img src="images/services_center.jpg" alt="Studio Recording" loading="lazy"></div>
+                          <p class="gray_text mb-2">Remote and in-studio bansuri, concert flute, and woodwind session recordings for films, teledramas, and albums.</p>
+                          <a href="index.html#contact"><button type="button" class="btn btn-underline red_arrow_btn cursor-scale">Read More <svg class="ms-1 button__icon-svg" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"></path></svg></button></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service_row_thumb d-none d-lg-block"><img src="images/services_center.jpg" alt="Studio Recording" loading="lazy"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="clearfix"></div>
+
+      <!-- Footer (Exact same as about.html & index.html) -->
+      <section class="contact_footer_section">
+        <footer class="bottom_footer_block">
+          <div class="footer_cursor_jelly" aria-hidden="true"></div>
+          <div class="container-fluid px-lg-5 px-3">
+            <div class="row g-4 align-items-start">
+              <div class="col-lg-3 col-md-4 col-sm-6 mb-4 mb-md-0">
+                <div class="footer_info_group">
+                  <p class="footer_info_line">Colombo, Sri Lanka</p>
+                  <p class="footer_info_line">
+                    <a href="mailto:asithaflute@gmail.com" class="footer_info_link cursor-scale">asithaflute@gmail.com</a>
+                  </p>
+                  <p class="footer_info_line mb-0">
+                    <a href="tel:+94778298119" class="footer_info_link cursor-scale">+94 77 82 98 119</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-lg-3 col-md-3 col-sm-6 mb-4 mb-md-0">
+                <ul class="footer_simple_nav">
+                  <li><a href="index.html" class="cursor-scale">Home</a></li>
+                  <li><a href="about.html" class="cursor-scale">About Asitha</a></li>
+                  <li><a href="index.html#played-tracks" class="cursor-scale">Music &amp; Tracks</a></li>
+                  <li><a href="index.html#updates" class="cursor-scale">News &amp; Updates</a></li>
+                  <li><a href="index.html#contact" class="cursor-scale">Contact &amp; Bookings</a></li>
+                </ul>
+              </div>
+
+              <div class="col-lg-6 col-md-5 text-lg-end text-start mt-3 mt-md-0">
+                <div class="footer_statement_wrap ms-lg-auto">
+                  <img class="footer-logo" src="images/logo.png" alt="Asitha">
+                  <h3>Breathing soul &amp; harmony<br>into timeless melodies</h3>
+                  <p class="footer_statement_desc ms-lg-auto">
+                    A captivating musical journey blending classical flutes, contemporary fusion, and ambient acoustic soundscapes for celebrations, concerts, and recordings worldwide.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer_bottom_row d-flex flex-wrap justify-content-between align-items-center">
+              <div class="footer_social_circles d-flex gap-2">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="footer_circle_icon cursor-scale" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+              </div>
+              <div class="footer_right_tools d-flex align-items-center gap-4">
+                <p class="footer_copyright mb-0">&copy; 2026 Asitha Senevirathne. All Rights Reserved.</p>
+              </div>
+            </div>
+          </div>
+        </footer>
+      </section>
+    </div>
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/gsap.min.js"></script>
+  <script src="js/ScrollTrigger.min.js"></script>
+  <script src="js/ScrollSmoother.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/TextPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/gsap.js"></script>
+  <script src="js/aos.js"></script>
+</body>
+
+</html>
