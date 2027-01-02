@@ -507,7 +507,7 @@ a:hover .red_arrow_btn .button__icon-svg {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.5) 35%, rgba(0, 0, 0, 0.15) 70%, transparent 100%);
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.5) 17%, rgba(0, 0, 0, 0.15) 35%, transparent 100%);
   z-index: 2;
   pointer-events: none;
   border-radius: 10px;
@@ -2548,7 +2548,6 @@ a:hover .red_arrow_btn .button__icon-svg {
   position: relative;
   z-index: 2;
   background-color: #0c0c0f;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
 }
 
 .bottom_footer_block {
@@ -2926,12 +2925,6 @@ a:hover .red_arrow_btn .button__icon-svg {
   position: relative;
   top: -12.5%;
   will-change: transform;
-  filter: grayscale(100%);
-  transition: filter 0.6s ease;
-}
-
-.services_bw_banner:hover .services_bw_img {
-  filter: grayscale(0%);
 }
 
 @media only screen and (max-width: 767px) {
@@ -2987,7 +2980,7 @@ a:hover .red_arrow_btn .button__icon-svg {
 }
 
 .service_row_title {
-  font-size: clamp(24px, 3vw, 40px);
+  font-size: clamp(24px, 3vw, 33px);
   font-weight: 600;
   letter-spacing: -0.02em;
   color: rgba(255, 255, 255, 0.42);
@@ -3437,4 +3430,161 @@ a:hover .red_arrow_btn .button__icon-svg {
   opacity: 0 !important;
   visibility: hidden !important;
   pointer-events: none !important;
+}
+
+
+/* Collaborative Playing Section */
+.services_list_section {
+  padding-bottom: 140px !important;
+}
+
+.collab_playing_section {
+  position: relative;
+  z-index: 2;
+  background-color: #0c0c0f;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
+  padding: 120px 0 110px;
+}
+
+.collab_highlights_list li {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.collab_highlights_list li:last-child {
+  border-bottom: none;
+}
+
+.collab_bullet {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #f5c518;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.collab_slider_wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.collabSwiper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.collabSwiper .swiper-wrapper {
+  flex: 1 1 0;
+  min-height: 0;
+  height: 100%;
+}
+
+.collabSwiper .swiper-slide {
+  height: 100%;
+}
+
+.collab_slide_img {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+@media only screen and (min-width: 992px) {
+  .collabSwiper {
+    position: absolute;
+    inset: 0;
+  }
+}
+
+@media only screen and (max-width: 991px) {
+  .collab_slider_wrap,
+  .collabSwiper,
+  .collabSwiper .swiper-wrapper,
+  .collabSwiper .swiper-slide {
+    height: auto;
+  }
+
+  .collab_slide_img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+.collab_slide_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.collab_swiper_pagination {
+  position: relative;
+  margin-top: 18px;
+  bottom: 0 !important;
+}
+
+.collab_swiper_pagination .swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.4);
+  opacity: 1;
+  width: 10px;
+  height: 10px;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.collab_swiper_pagination .swiper-pagination-bullet-active {
+  background: #e63946;
+  transform: scale(1.2);
+}
+
+.collab_btn_group .btn_yellow_book,
+.collab_btn_group .btn_whatsapp_contact {
+  height: 48px !important;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn_yellow_book {
+  background-color: #f5c518;
+  color: #111111;
+  font-weight: 600;
+  padding: 12px 26px;
+  border-radius: 50px;
+  border: 1px solid #f5c518;
+  display: inline-flex;
+  align-items: center;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.btn_yellow_book:hover {
+  background-color: #e0b20e;
+  color: #111111;
+  transform: translateY(-2px);
+}
+
+.btn_whatsapp_contact {
+  background-color: transparent;
+  color: #25d366;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 50px;
+  border: 1px solid #25d366;
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.btn_whatsapp_contact:hover {
+  background-color: #25d366;
+  color: #111111;
+  transform: translateY(-2px);
 }
